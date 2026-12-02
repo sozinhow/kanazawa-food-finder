@@ -375,10 +375,6 @@ export default function App() {
     () => nearby(rows, point, radius, category, order, saved, library),
     [point.lat, point.lng, radius, category, order, saved, library],
   );
-  const mapItems = useMemo(
-    () => (library ? results.filter((r) => r.distance <= radius) : results),
-    [results, radius, library],
-  );
   const selectedVenue = rows.find((r) => r.id === selected);
   useEffect(() => {
     setPageSize(12);
@@ -487,7 +483,7 @@ export default function App() {
             <FoodMap
               point={point}
               radius={radius}
-              items={mapItems}
+              items={results}
               live={live}
               onSelect={setSelected}
             />

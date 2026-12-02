@@ -87,6 +87,7 @@ export default function FoodMap({
       interactive: false,
     }).addTo(group);
     items.forEach((r, i) => {
+      if (r.distance > radius) return;
       const icon = L.divIcon({
         className: "food-marker-shell",
         html: '<span class="food-marker">' + (i + 1) + "</span>",
@@ -99,6 +100,7 @@ export default function FoodMap({
         alt: r.name,
         zIndexOffset: 100 - Math.min(i, 99),
       }).addTo(group);
+      marker.getElement()?.setAttribute("aria-label", (i + 1) + " · " + r.name);
       const label = document.createElement("span");
       label.textContent = r.name;
       marker.bindTooltip(label, { direction: "top", offset: [0, -29] });
@@ -113,6 +115,7 @@ export default function FoodMap({
     L.marker([point.lat, point.lng], {
       icon: user,
       interactive: false,
+      keyboard: false,
       zIndexOffset: 150,
       title: live ? "GPS 位置" : "示範位置",
     }).addTo(group);

@@ -2,12 +2,14 @@ import { useEffect, useRef, useState } from "react";
 import L from "leaflet";
 import { LocateFixed, Minus, Plus } from "lucide-react";
 import "leaflet/dist/leaflet.css";
-import type { Point, Hit } from "./model";
+import type { Point } from "./model";
 
+type MapVenue = Point & { id: string; name: string; distance: number };
 type Props = {
   point: Point;
   radius: number;
-  items: Hit[];
+  items: MapVenue[];
+  personalPins: MapVenue[];
   live: boolean;
   onSelect: (id: string) => void;
 };
@@ -15,6 +17,7 @@ export default function FoodMap({
   point,
   radius,
   items,
+  personalPins,
   live,
   onSelect,
 }: Props) {
@@ -86,11 +89,18 @@ export default function FoodMap({
       fillOpacity: 0.095,
       interactive: false,
     }).addTo(group);
-    items.forEach((r, i) => {
+    [...items, ...personalPins].forEach((r, i) => {
       if (r.distance > radius) return;
+      const personal = i >= items.length;
+      const badge = personal ? "♥" : String(i + 1);
       const icon = L.divIcon({
         className: "food-marker-shell",
-        html: '<span class="food-marker">' + (i + 1) + "</span>",
+        html:
+          '<span class="food-marker' +
+          (personal ? " personal-marker" : "") +
+          '">' +
+          badge +
+          "</span>",
         iconSize: [30, 35],
         iconAnchor: [15, 33],
       });
@@ -100,7 +110,12 @@ export default function FoodMap({
         alt: r.name,
         zIndexOffset: 100 - Math.min(i, 99),
       }).addTo(group);
-      marker.getElement()?.setAttribute("aria-label", (i + 1) + " · " + r.name);
+      marker
+        .getElement()
+        ?.setAttribute(
+          "aria-label",
+          (personal ? "我的收藏" : badge) + " · " + r.name,
+        );
       const label = document.createElement("span");
       label.textContent = r.name;
       marker.bindTooltip(label, { direction: "top", offset: [0, -29] });
@@ -119,7 +134,7 @@ export default function FoodMap({
       zIndexOffset: 150,
       title: live ? "GPS 位置" : "示範位置",
     }).addTo(group);
-  }, [point.lat, point.lng, radius, items, live]);
+  }, [point.lat, point.lng, radius, items, personalPins, live]);
   return (
     <div className="map-wrap">
       <div ref={element} className="map" aria-label="附近餐廳互動地圖" />

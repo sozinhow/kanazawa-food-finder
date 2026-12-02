@@ -1,4 +1,12 @@
-export type City = "金澤" | "富山" | "高山";
+export const regions = {
+  金澤: { roman: "KANAZAWA", municipality: "金沢市" },
+  高岡: { roman: "TAKAOKA", municipality: "高岡市" },
+  富山: { roman: "TOYAMA", municipality: "富山市" },
+  白川鄉: { roman: "SHIRAKAWA-GO", municipality: "白川村" },
+  高山: { roman: "TAKAYAMA", municipality: "高山市" },
+  敦賀: { roman: "TSURUGA", municipality: "敦賀市" },
+};
+export type City = keyof typeof regions;
 export type Point = { lat: number; lng: number };
 export type Schedule = Record<string, [string, string][]>;
 export type Restaurant = Point & {
@@ -13,21 +21,14 @@ export type Restaurant = Point & {
   hours: Schedule | null;
   hoursNote: string | null;
   sources: { label: string; url: string }[];
+  tabelogRating: number;
+  ratingCheckedOn: string;
   priority: number;
   video?: { label: string; url: string } | null;
   photoPage?: string | null;
-  reviewUrl?: string | null;
+  reviewUrl: string;
 };
-export const places = {
-  金澤: {
-    lat: 36.57155,
-    lng: 136.65608,
-    label: "近江町市場",
-    roman: "KANAZAWA",
-  },
-  富山: { lat: 36.70168, lng: 137.2136, label: "富山站", roman: "TOYAMA" },
-  高山: { lat: 36.14108, lng: 137.25894, label: "古街", roman: "TAKAYAMA" },
-} satisfies Record<City, Point & { label: string; roman: string }>;
+export type FoodStop = Point & { city: City; label: string };
 export const radii = [300, 500, 1000, 2000];
 export function metres(a: Point, b: Point): number {
   const rad = Math.PI / 180,
@@ -119,7 +120,7 @@ export function mapsLink(r: Restaurant) {
   );
 }
 export function placeLink(r: Restaurant) {
-  const cityName = { 金澤: "金沢市", 富山: "富山市", 高山: "高山市" }[r.city];
+  const cityName = regions[r.city].municipality;
   return (
     "https://www.google.com/maps/search/?" +
     new URLSearchParams({ api: "1", query: r.ja + " " + cityName })

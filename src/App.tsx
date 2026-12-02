@@ -8,7 +8,7 @@ import {
   ExternalLink,
   Heart,
   LocateFixed,
-  Map,
+  Map as MapIcon,
   MapPin,
   Navigation,
   Play,
@@ -23,23 +23,32 @@ import {
   ChevronRight,
 } from "lucide-react";
 import {
-  places,
+  regions,
   nearby,
   metres,
   opening,
   prettyDistance,
   radii,
   mapsLink,
-  placeLink,
 } from "./model";
-import type { City, Point, Restaurant } from "./model";
+import type { City, FoodStop, Point, Restaurant } from "./model";
+import { foodStops } from "./stops";
 import { useGPS } from "./gps";
 import FoodMap from "./FoodMap";
+import {
+  AddFavourite,
+  PersonalPlaces,
+  usePersonalPlaces,
+} from "./FavouriteManager";
+import { personalCategories, tabelogBranchId } from "./personalPlaces";
 import database from "./restaurants.json";
 import photos from "./photos.json";
 
 const rows = database as Restaurant[];
-const cities = Object.keys(places) as City[];
+const catalogByBranch = new Map(
+  rows.map((r) => [tabelogBranchId(r.reviewUrl), r]),
+);
+const cities = Object.keys(regions) as City[];
 const imageLibrary: Record<
   string,
   {
@@ -50,24 +59,21 @@ const imageLibrary: Record<
     licenseUrl: string;
   }
 > = photos;
-const categories = [
-  "全部",
-  "海鮮",
-  "拉麵",
-  "牛肉",
-  "甜品",
-  "小食",
-  "洋食",
-  "日本料理",
-  "其他",
-].filter((c) => c === "全部" || rows.some((r) => r.category === c));
+const categories = ["全部", ...personalCategories];
 const weekdays = ["日", "一", "二", "三", "四", "五", "六"];
 const storageKey = "hokuriku-food:favourites:v1";
 function initialFavourites(): string[] {
   try {
     const value = JSON.parse(localStorage.getItem(storageKey) ?? "[]");
     return Array.isArray(value)
-      ? value.filter((v: unknown) => typeof v === "string")
+      ? Array.from(
+          new Set<string>(
+            value.filter(
+              (v: unknown) =>
+                typeof v === "string" && rows.some((r) => r.id === v),
+            ),
+          ),
+        )
       : [];
   } catch {
     return [];
@@ -250,6 +256,12 @@ function Venue({
         <p>{r.note}</p>
         <div className="facts">
           <div>
+            <strong>食べログ分店總評</strong>
+            <span>
+              {r.tabelogRating.toFixed(2)} / 5 · {r.ratingCheckedOn} 查閱
+            </span>
+          </div>
+          <div>
             <strong>參考價錢</strong>
             <span>{r.price || "未有已核實價錢，請查看店方餐牌。"}</span>
           </div>
@@ -287,13 +299,9 @@ function Venue({
             店舖實拍相片
             <ExternalLink />
           </a>
-          <a
-            href={r.reviewUrl || placeLink(r)}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href={r.reviewUrl} target="_blank" rel="noopener noreferrer">
             <MessagesSquare />
-            {r.reviewUrl ? "食客評價" : "Google Maps 店舖及食評"}
+            食べログ（Tabelog）分店食評
             <ExternalLink />
           </a>
           {r.video && (
@@ -340,49 +348,110 @@ function Venue({
 }
 export default function App() {
   const gps = useGPS();
-  const [city, setCity] = useState<City>("金澤"),
+  const personal = usePersonalPlaces();
+  const [stop, setStop] = useState<FoodStop>(foodStops[0]),
     [radius, setRadius] = useState(500),
     [category, setCategory] = useState("全部"),
     [order, setOrder] = useState("距離");
   const [library, setLibrary] = useState(false),
-    [saved, setSaved] = useState(initialFavourites),
+    [bookmarks, setSaved] = useState(initialFavourites),
     [selected, setSelected] = useState<string | null>(null),
     [locations, setLocations] = useState(false);
   const [now, setNow] = useState(() => new Date()),
     [storageIssue, setStorageIssue] = useState(false),
     [pageSize, setPageSize] = useState(12);
   useEffect(() => {
+    const refresh = (event: StorageEvent) => {
+      if (event.key === storageKey || event.key === null)
+        setSaved(initialFavourites());
+    };
+    window.addEventListener("storage", refresh);
+    return () => window.removeEventListener("storage", refresh);
+  }, []);
+  useEffect(() => {
     const timer = setInterval(() => setNow(new Date()), 30000);
     return () => clearInterval(timer);
   }, []);
-  const point = gps.fix || places[city],
+  const [browseCity, setBrowseCity] = useState<City>(stop.city);
+  const point = gps.fix || stop,
     live = !!gps.fix;
-  const closestCity = cities.reduce((a, b) =>
-    metres(point, places[a]) < metres(point, places[b]) ? a : b,
+  const nearest = foodStops.reduce((a, b) =>
+    metres(point, a) <= metres(point, b) ? a : b,
   );
-  const nearCity =
-    metres(point, places[closestCity]) < 20000 ? closestCity : null;
-  const nearestMarket = nearCity && metres(point, places[nearCity]) <= 450;
+  const landmarkDistance = metres(point, nearest);
+  const nearCity = landmarkDistance < 20000 ? nearest.city : null;
   const locationTitle = live
     ? nearCity
-      ? nearestMarket
-        ? nearCity + "・" + places[nearCity].label
+      ? landmarkDistance <= 450
+        ? nearCity + "・" + nearest.label
         : nearCity + "附近"
       : "我嘅位置"
-    : city + "・" + places[city].label;
-  const area = live ? nearCity : city;
+    : stop.city + "・" + stop.label;
+  const area = live ? nearCity : stop.city;
+  const saved = useMemo(() => {
+    const ids = new Set(bookmarks);
+    for (const p of personal.places) {
+      const match = catalogByBranch.get(tabelogBranchId(p.reviewUrl));
+      if (match) ids.add(match.id);
+    }
+    return [...ids];
+  }, [bookmarks, personal.places]);
   const results = useMemo(
     () => nearby(rows, point, radius, category, order, saved, library),
     [point.lat, point.lng, radius, category, order, saved, library],
   );
+  const knownSaved = results.filter((r) => saved.includes(r.id));
+  const otherResults = results.filter((r) => !saved.includes(r.id));
+  const orderedHits = [...knownSaved, ...otherResults];
+  const ownPlaces = personal.places.filter(
+    (p) => !catalogByBranch.has(tabelogBranchId(p.reviewUrl)),
+  );
+  const ownHits = ownPlaces
+    .filter(
+      (p) =>
+        (category === "全部" || category === (p.category || "其他")) &&
+        (library || (p.point && metres(point, p.point) <= radius)),
+    )
+    .sort(
+      (a, b) =>
+        (a.point ? metres(point, a.point) : Infinity) -
+          (b.point ? metres(point, b.point) : Infinity) ||
+        a.name.localeCompare(b.name),
+    );
+  const personalPins = ownHits.flatMap((p) =>
+    p.point
+      ? [
+          {
+            ...p.point,
+            id: p.id,
+            name: p.name,
+            distance: metres(point, p.point),
+          },
+        ]
+      : [],
+  );
+  const count = results.length + ownHits.length;
+  const savedCount = saved.length + ownPlaces.length;
   const selectedVenue = rows.find((r) => r.id === selected);
+  const selectedPersonal = ownPlaces.find((p) => p.id === selected);
   useEffect(() => {
     setPageSize(12);
-  }, [category, order, radius, library, city]);
+  }, [category, order, radius, library, stop]);
+  function showLocations() {
+    setBrowseCity(area || stop.city);
+    setLocations(true);
+  }
   function toggle(id: string) {
-    const next = saved.includes(id)
-      ? saved.filter((v) => v !== id)
-      : [...saved, id];
+    const removing = saved.includes(id);
+    if (removing) {
+      const promoted = personal.places.find(
+        (p) => catalogByBranch.get(tabelogBranchId(p.reviewUrl))?.id === id,
+      );
+      if (promoted) personal.remove(promoted.id);
+    }
+    const next = removing
+      ? bookmarks.filter((v) => v !== id)
+      : [...bookmarks, id];
     setSaved(next);
     try {
       localStorage.setItem(storageKey, JSON.stringify(next));
@@ -425,7 +494,7 @@ export default function App() {
               aria-pressed={library}
             >
               <Bookmark />
-              我的收藏{saved.length > 0 && <b>{saved.length}</b>}
+              我的收藏{savedCount > 0 && <b>{savedCount}</b>}
             </button>
           </nav>
         </div>
@@ -435,11 +504,11 @@ export default function App() {
           <div className="hero-copy">
             <div className="hero-kicker">
               <MapPin size={15} />
-              {area ? places[area].roman + "  /  JAPAN" : "GPS LOCATION"}
+              {area ? regions[area].roman + "  /  JAPAN" : "GPS LOCATION"}
             </div>
             <h1>{locationTitle}</h1>
             <div className="hero-status">
-              <button className="mode" onClick={() => setLocations(true)}>
+              <button className="mode" onClick={showLocations}>
                 <i className={live ? "live" : ""} />
                 {live ? (stale ? "上次 GPS 位置" : "即時 GPS") : "示範位置"}
                 <ChevronDown size={14} />
@@ -451,7 +520,7 @@ export default function App() {
                     : gps.fix && Number.isFinite(gps.fix.accuracy)
                       ? "精確度約 " + Math.round(gps.fix.accuracy) + " m"
                       : "位置已更新"
-                  : "可切換三個城市"}
+                  : "揀沿途車站或景點"}
               </span>
             </div>
           </div>
@@ -475,7 +544,7 @@ export default function App() {
           <aside className="map-panel">
             <div className="panel-head">
               <div>
-                <Map size={20} />
+                <MapIcon size={20} />
                 <h2>美食地圖</h2>
               </div>
               <span className="map-label">FOOD MAP</span>
@@ -483,7 +552,8 @@ export default function App() {
             <FoodMap
               point={point}
               radius={radius}
-              items={results}
+              items={orderedHits}
+              personalPins={personalPins}
               live={live}
               onSelect={setSelected}
             />
@@ -524,7 +594,7 @@ export default function App() {
             <div className="list-head">
               <div>
                 <h2>{library ? "我的收藏" : "附近餐廳"}</h2>
-                <span className="count">{results.length} 間</span>
+                <span className="count">{count} 間</span>
               </div>
               <label className="sort">
                 <ListFilter size={17} />
@@ -539,17 +609,39 @@ export default function App() {
                 <ChevronDown size={14} />
               </label>
             </div>
+            {library && (
+              <AddFavourite
+                catalog={rows}
+                savedIds={saved}
+                onSaveKnown={(id) => {
+                  if (!saved.includes(id)) toggle(id);
+                }}
+                places={personal.places}
+                onAdd={personal.add}
+              />
+            )}
+            <p className="list-note">
+              只收錄食べログ分店總評高過 3.30 嘅餐廳。
+            </p>
             <div className="filter-strip" aria-label="美食分類">
-              {categories.map((c) => (
-                <button
-                  className={category === c ? "active" : ""}
-                  key={c}
-                  onClick={() => setCategory(c)}
-                  aria-pressed={category === c}
-                >
-                  {c === "全部" && <SlidersHorizontal size={14} />} {c}
-                </button>
-              ))}
+              {categories
+                .filter(
+                  (c) =>
+                    c === "全部" ||
+                    c === category ||
+                    rows.some((r) => r.category === c) ||
+                    ownPlaces.some((p) => (p.category || "其他") === c),
+                )
+                .map((c) => (
+                  <button
+                    className={category === c ? "active" : ""}
+                    key={c}
+                    onClick={() => setCategory(c)}
+                    aria-pressed={category === c}
+                  >
+                    {c === "全部" && <SlidersHorizontal size={14} />} {c}
+                  </button>
+                ))}
             </div>
             {library && (
               <p className="list-note">
@@ -561,91 +653,141 @@ export default function App() {
                 先顯示你已收藏嘅店，再按地方特色同招牌菜排序。
               </p>
             )}
-            <div className="venue-list">
-              {results.slice(0, pageSize).map((r, i) => {
-                const photo = photoFor(r),
-                  fav = saved.includes(r.id);
-                return (
-                  <article key={r.id} className="venue-card">
-                    <button
-                      className="card-main"
-                      onClick={() => setSelected(r.id)}
-                      aria-label={"查看" + r.name + "詳情"}
-                    >
-                      <div className="card-photo">
-                        {photo ? (
-                          <img
-                            src={"./" + photo.path}
-                            alt=""
-                            loading={i < 3 ? "eager" : "lazy"}
-                          />
-                        ) : (
-                          <Utensils />
-                        )}
-                        <span className="map-number">{i + 1}</span>
-                      </div>
-                      <div className="card-copy">
-                        <div className="card-meta">
-                          <span className="food-type">{r.category}</span>
-                          <span className="distance">
-                            <Navigation size={12} />
-                            {prettyDistance(r.distance)}
-                          </span>
-                        </div>
-                        <h3>{r.name}</h3>
-                        <p className="card-dishes">
-                          {r.specialties.slice(0, 2).join("・")}
-                        </p>
-                        <div className="card-foot">
-                          <HoursBadge r={r} now={now} />
-                          {r.price && (
-                            <span className="card-price">{r.price}</span>
-                          )}
-                        </div>
-                      </div>
-                    </button>
-                    <button
-                      className={"bookmark " + (fav ? "selected" : "")}
-                      onClick={() => toggle(r.id)}
-                      aria-pressed={fav}
-                      aria-label={(fav ? "取消收藏" : "收藏") + r.name}
-                    >
-                      <Bookmark
-                        size={19}
-                        fill={fav ? "currentColor" : "none"}
-                      />
-                    </button>
-                  </article>
-                );
-              })}
-            </div>
-            {!results.length && (
+            {personal.storageWarning && (
+              <p className="list-note" role="status">
+                {personal.storageWarning}
+              </p>
+            )}
+            {ownHits.length > 0 && (
+              <PersonalPlaces
+                places={ownHits}
+                onRemove={personal.remove}
+                origin={point}
+                title={library ? "我加入嘅餐廳" : "我加入嘅附近餐廳"}
+              />
+            )}
+            {[
+              {
+                title: library ? "已收藏嘅推介" : "我的心水",
+                hits: knownSaved,
+                offset: 0,
+              },
+              {
+                title: "其他附近餐廳",
+                hits: otherResults,
+                offset: knownSaved.length,
+              },
+            ].map(
+              ({ title, hits, offset }) =>
+                hits.length > 0 && (
+                  <section
+                    className="venue-group"
+                    key={title}
+                    aria-label={title}
+                  >
+                    {(library ||
+                      knownSaved.length > 0 ||
+                      ownHits.length > 0) && (
+                      <h3 className="group-title">
+                        {title} <small>{hits.length} 間</small>
+                      </h3>
+                    )}
+                    <div className="venue-list">
+                      {hits.slice(0, pageSize).map((r, index) => {
+                        const i = offset + index;
+                        const photo = photoFor(r),
+                          fav = saved.includes(r.id);
+                        return (
+                          <article key={r.id} className="venue-card">
+                            <button
+                              className="card-main"
+                              onClick={() => setSelected(r.id)}
+                              aria-label={"查看" + r.name + "詳情"}
+                            >
+                              <div className="card-photo">
+                                {photo ? (
+                                  <img
+                                    src={"./" + photo.path}
+                                    alt=""
+                                    loading={i < 3 ? "eager" : "lazy"}
+                                  />
+                                ) : (
+                                  <Utensils />
+                                )}
+                                <span className="map-number">{i + 1}</span>
+                              </div>
+                              <div className="card-copy">
+                                <div className="card-meta">
+                                  <span className="food-type">
+                                    {r.category}
+                                  </span>
+                                  <span className="tabelog-score">
+                                    食べログ {r.tabelogRating.toFixed(2)}
+                                  </span>
+                                  <span className="distance">
+                                    <Navigation size={12} />
+                                    {prettyDistance(r.distance)}
+                                  </span>
+                                </div>
+                                <h3>{r.name}</h3>
+                                <p className="card-dishes">
+                                  {r.specialties.slice(0, 2).join("・")}
+                                </p>
+                                <div className="card-foot">
+                                  <HoursBadge r={r} now={now} />
+                                  {r.price && (
+                                    <span className="card-price">
+                                      {r.price}
+                                    </span>
+                                  )}
+                                </div>
+                              </div>
+                            </button>
+                            <button
+                              className={"bookmark " + (fav ? "selected" : "")}
+                              onClick={() => toggle(r.id)}
+                              aria-pressed={fav}
+                              aria-label={(fav ? "取消收藏" : "收藏") + r.name}
+                            >
+                              <Bookmark
+                                size={19}
+                                fill={fav ? "currentColor" : "none"}
+                              />
+                            </button>
+                          </article>
+                        );
+                      })}
+                    </div>
+                  </section>
+                ),
+            )}
+            {!count && (
               <div className="empty">
                 <span>{library ? <Heart /> : <Compass />}</span>
                 <h3>
                   {library
-                    ? saved.length
+                    ? savedCount
                       ? "呢個分類未有收藏"
                       : "未有收藏餐廳"
                     : "附近未有符合條件嘅餐廳"}
                 </h3>
                 <p>
                   {library
-                    ? "撳餐廳旁邊嘅書籤，就可以喺呢度搵返。"
+                    ? "可以喺上面搜尋店名、貼分店連結，或者撳附近餐廳旁邊嘅書籤。"
                     : live && !nearCity
-                      ? "目前收錄金澤、富山同高山，可用示範位置預覽。"
+                      ? "可揀沿途車站或景點，預覽當區嘅食べログ餐廳。"
                       : "可以試吓放大搜尋半徑，或者睇其他分類。"}
                 </p>
                 <button
                   className="outline-button"
                   onClick={() => {
                     if (library) changeTab(false);
-                    else if (live && !nearCity) setLocations(true);
+                    else if (live && !nearCity) showLocations();
                     else {
                       setCategory("全部");
                       setRadius(2000);
                       if (radius === 2000 && category === "全部")
-                        setLocations(true);
+                        showLocations();
                     }
                   }}
                 >
@@ -659,7 +801,8 @@ export default function App() {
                 </button>
               </div>
             )}
-            {results.length > pageSize && (
+            {(knownSaved.length > pageSize ||
+              otherResults.length > pageSize) && (
               <button
                 className="more"
                 onClick={() => setPageSize((n) => n + 12)}
@@ -672,7 +815,7 @@ export default function App() {
         <footer>
           <span>
             <BookOpen size={16} />
-            收錄金澤、富山及高山 {rows.length} 間餐廳
+            {cities.length} 個地區・{rows.length} 間食べログ餐廳
           </span>
           <span>
             <Camera size={14} />
@@ -706,27 +849,38 @@ export default function App() {
               </span>
               {live ? <Check /> : <ChevronRight />}
             </button>
-            <h3>示範位置</h3>
-            {cities.map((c) => (
-              <button
-                className="location-item"
-                key={c}
-                onClick={() => {
-                  gps.useDemo();
-                  setCity(c);
-                  setLocations(false);
-                }}
+            <label className="region-select">
+              預覽地區
+              <select
+                value={browseCity}
+                onChange={(e) => setBrowseCity(e.target.value as City)}
               >
-                <MapPin />
-                <span>
-                  <strong>
-                    {c}・{places[c].label}
-                  </strong>
-                  <small>{places[c].roman}</small>
-                </span>
-                {!live && city === c ? <Check /> : <ChevronRight />}
-              </button>
-            ))}
+                {cities.map((c) => (
+                  <option key={c} value={c}>
+                    {c}
+                  </option>
+                ))}
+              </select>
+            </label>
+            {foodStops
+              .filter((s) => s.city === browseCity)
+              .map((s) => (
+                <button
+                  className="location-item"
+                  key={s.label}
+                  onClick={() => {
+                    gps.useDemo();
+                    setStop(s);
+                    setLocations(false);
+                  }}
+                >
+                  <MapPin />
+                  <span>
+                    <strong>{s.label}</strong>
+                  </span>
+                  {!live && stop === s ? <Check /> : <ChevronRight />}
+                </button>
+              ))}
           </div>
         </Dialog>
       )}
@@ -740,6 +894,21 @@ export default function App() {
           now={now}
           live={live}
         />
+      )}
+      {selectedPersonal && (
+        <Dialog label={selectedPersonal.name} onClose={closeDetails}>
+          <div className="sheet-body">
+            <PersonalPlaces
+              places={[selectedPersonal]}
+              origin={point}
+              onRemove={(id) => {
+                personal.remove(id);
+                closeDetails();
+              }}
+              title="我加入嘅餐廳"
+            />
+          </div>
+        </Dialog>
       )}
     </>
   );

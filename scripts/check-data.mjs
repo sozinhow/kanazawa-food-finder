@@ -6,8 +6,12 @@ const areas = {
   金澤: [36.45, 36.68, 136.53, 136.81],
   富山: [36.48, 36.85, 137.03, 137.37],
   高山: [35.9, 36.4, 137.05, 137.65],
+  高岡: [36.69, 36.88, 136.94, 137.09],
+  白川鄉: [36.21, 36.3, 136.86, 136.95],
+  敦賀: [35.6, 35.68, 136.02, 136.12],
 };
 const unique = new Set();
+const tabelogBranches = new Set();
 const https = (s) => typeof s === "string" && new URL(s).protocol === "https:";
 for (const r of data) {
   assert.ok(!unique.has(r.id), r.id + " duplicate ID");
@@ -25,7 +29,30 @@ for (const r of data) {
     r.sources.every((s) => s.label && https(s.url)) && https(r.photoPage),
     r.id + " missing source or photo link",
   );
-  assert.ok(!r.reviewUrl || https(r.reviewUrl), r.id + " invalid reviews");
+  const branch = /^https:\/\/tabelog\.com\/[a-z]+\/A\d+\/A\d+\/(\d{8})\/$/.exec(
+    r.reviewUrl,
+  )?.[1];
+  assert.ok(branch, r.id + " needs a Tabelog branch overview URL");
+  assert.ok(
+    Number.isFinite(r.tabelogRating) &&
+      r.tabelogRating > 3.3 &&
+      r.tabelogRating <= 5 &&
+      Number(r.tabelogRating.toFixed(2)) === r.tabelogRating,
+    r.id +
+      " needs a Tabelog rating above 3.30 and at most 5, with at most two decimals",
+  );
+  const date = new Date(r.ratingCheckedOn);
+  assert.ok(
+    /^\d{4}-\d{2}-\d{2}$/.test(r.ratingCheckedOn) &&
+      Number.isFinite(date.getTime()) &&
+      date.toISOString().slice(0, 10) === r.ratingCheckedOn,
+    r.id + " needs a valid ISO rating verification date",
+  );
+  assert.ok(
+    !tabelogBranches.has(branch),
+    r.id + " duplicates a Tabelog branch",
+  );
+  tabelogBranches.add(branch);
   if (r.video)
     assert.ok(
       r.video.label &&

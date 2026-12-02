@@ -183,6 +183,26 @@ nav b {
 main {
   padding-top: 24px;
 }
+.library-views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  width: fit-content;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--rule);
+}
+.library-views a {
+  display: inline-block;
+  padding: 10px 15px;
+  min-height: 44px;
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 650;
+}
+.library-views a[aria-current="page"] {
+  color: var(--red);
+  box-shadow: inset 0 -3px var(--red);
+}
 .hero {
   isolation: isolate;
   position: relative;

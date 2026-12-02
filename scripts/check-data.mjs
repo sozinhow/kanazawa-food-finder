@@ -1,6 +1,7 @@
 import { readFileSync, existsSync } from "node:fs";
 import assert from "node:assert/strict";
 const data = JSON.parse(readFileSync("src/restaurants.json", "utf8"));
+const picks = JSON.parse(readFileSync("src/picks.json", "utf8"));
 const photos = JSON.parse(readFileSync("src/photos.json", "utf8"));
 const areas = {
   金澤: [36.45, 36.68, 136.53, 136.81],
@@ -76,6 +77,35 @@ for (const r of data) {
         );
       }
   } else assert.ok(r.hoursNote, r.id + " undocumented hours");
+}
+const selectedIds = new Set();
+for (const pick of picks) {
+  assert.ok(
+    unique.has(pick.id) && !selectedIds.has(pick.id),
+    "Unknown or duplicate pick: " + pick.id,
+  );
+  selectedIds.add(pick.id);
+  assert.ok(
+    pick.dish && pick.stop && pick.why && pick.sources.length,
+    "Incomplete pick: " + pick.id,
+  );
+  for (const source of pick.sources) {
+    assert.ok(
+      source.publisher &&
+        https(source.url) &&
+        ["video", "article"].includes(source.kind),
+      "Missing source for " + pick.id,
+    );
+    if (source.kind === "video") {
+      const video = new URL(source.url);
+      assert.ok(
+        video.hostname === "www.youtube.com" &&
+          video.pathname === "/watch" &&
+          /^[\w-]{11}$/.test(video.searchParams.get("v") ?? ""),
+        "Expected a YouTube video for " + pick.id,
+      );
+    }
+  }
 }
 for (const photo of Object.values(photos)) {
   assert.ok(

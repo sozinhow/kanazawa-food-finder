@@ -1,0 +1,177 @@
+[
+  {
+    "id": "kanazawa-ikiikitei-omicho",
+    "stop": "近江町市場",
+    "dish": "迷你金澤海鮮丼",
+    "why": "早市第一站可以叫迷你丼，試金澤港送到嘅魚，留返胃口逛市場。滿座時先喺店門登記。",
+    "sources": [
+      {
+        "kind": "video",
+        "publisher": "金沢回転寿司🍣",
+        "url": "https://www.youtube.com/watch?v=0RcCOGal6S0"
+      },
+      {
+        "kind": "article",
+        "publisher": "金澤市觀光協會",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/omicho"
+      }
+    ]
+  },
+  {
+    "id": "kanazawa-otsuka",
+    "stop": "片町・長町附近",
+    "dish": "Hanton Rice",
+    "why": "行完長町去片町食午餐，試一碟金澤洋食。薄蛋下係茄汁飯，上面有炸旗魚、炸蝦同他他醬。",
+    "sources": [
+      {
+        "kind": "video",
+        "publisher": "OMAKE CHANNEL・宮崎由加",
+        "url": "https://www.youtube.com/watch?v=TkuuYnn7wsQ"
+      },
+      {
+        "kind": "article",
+        "publisher": "HAB 北陸朝日放送",
+        "url": "https://www.hab.co.jp/yudoki/?p=4778"
+      }
+    ]
+  },
+  {
+    "id": "kanazawa-oden-kuroyuri",
+    "stop": "金澤站・百番街",
+    "dish": "關東煮車麩、梅貝",
+    "why": "返到金澤站想食熱嘢，可以直接去百番街。先點一件吸滿湯汁嘅車麩，再配一隻有咬口嘅梅貝。",
+    "sources": [
+      {
+        "kind": "video",
+        "publisher": "ナノライプ 石川移住計画！",
+        "url": "https://www.youtube.com/watch?v=ffJLV_QtXWU"
+      },
+      {
+        "kind": "article",
+        "publisher": "金沢観光推進委員会",
+        "url": "https://kanazawa.cc/kanazawakuroyuri.html"
+      }
+    ]
+  },
+  {
+    "id": "takaoka-tb-16000088",
+    "stop": "高岡站北口",
+    "dish": "黑醬油拉麵配昆布飯糰",
+    "why": "由雨晴返到高岡站，跟佐々木琴子片中嘅點法，一啖濃味黑醬油湯麵、一啖裹上昆布絲嘅飯糰。影片由分店嗰段開始。",
+    "sources": [
+      {
+        "kind": "video",
+        "publisher": "佐々木琴子",
+        "url": "https://www.youtube.com/watch?v=_IkT883J7QU&t=175s"
+      },
+      {
+        "kind": "article",
+        "publisher": "高岡市地域おこし協力隊・ちいなび",
+        "url": "https://note.com/chiinabitakaoka/n/n1d82eedf8681"
+      }
+    ]
+  },
+  {
+    "id": "takaoka-tb-16008697",
+    "stop": "雨晴海岸・道之驛二樓",
+    "dish": "季節甜品「雨晴サンデー」",
+    "why": "沿海行完可以上二樓歇腳，坐窗邊望富山灣。KNB 採訪嗰期嘅新地配高岡國吉蘋果，到訪時可以問當季有咩口味。",
+    "sources": [
+      {
+        "kind": "article",
+        "publisher": "KNB 北日本放送",
+        "url": "https://www.knb.ne.jp/nannan/5381/"
+      },
+      {
+        "kind": "article",
+        "publisher": "高岡觀光協會",
+        "url": "https://www.takaoka.or.jp/blog/detail_154.html"
+      }
+    ]
+  },
+  {
+    "id": "toyama-shiroebi",
+    "stop": "富山站・とやマルシェ",
+    "dish": "富山灣白蝦刺身丼",
+    "why": "轉車前想試富山灣白蝦，可以留喺站內食。刺身丼食到蝦肉嘅清甜，想比較口感，可以加點炸白蝦。",
+    "sources": [
+      {
+        "kind": "video",
+        "publisher": "富山グルメチャンネル",
+        "url": "https://www.youtube.com/watch?v=cAJ1ZGtxuys"
+      },
+      {
+        "kind": "article",
+        "publisher": "富山グルメチャンネル・試食記",
+        "url": "https://toyamatabelog.com/toyama-station-whiteshrimp-review-hometowntax/"
+      }
+    ]
+  },
+  {
+    "id": "shirakawago-purin",
+    "stop": "白川鄉・荻町",
+    "dish": "水布甸",
+    "why": "CBC 主持喺荻町試嘅係「水ぷりん」，一羹有白川鄉湧水啫喱同滑布甸。下午到村想試就先去，店舖一般 16:30 收。",
+    "sources": [
+      {
+        "kind": "article",
+        "publisher": "CBC 電視台《チャント！》",
+        "url": "https://hicbc.com/magazine/article/?id=chant-special-column-26111301"
+      }
+    ]
+  },
+  {
+    "id": "takayama-maruaki-tenman",
+    "stop": "高山站去三町筋途中",
+    "dish": "飛驒牛燒肉御膳",
+    "why": "由高山站行去古街途中，可以喺精肉店直營嘅丸明坐低食飛驒牛。午餐揀燒肉御膳，想試味噌香就揀朴葉味噌燒御膳；趕車要預等位。",
+    "sources": [
+      {
+        "kind": "video",
+        "publisher": "ussiiうっしー",
+        "url": "https://www.youtube.com/watch?v=KDTaPvKr3Qk"
+      },
+      {
+        "kind": "article",
+        "publisher": "M’s のあれこれ・午餐實食",
+        "url": "https://msblog.westernkids.net/maruaki"
+      }
+    ]
+  },
+  {
+    "id": "takayama-3141",
+    "stop": "高山古街・上三之町",
+    "dish": "黑蜜蕨餅「早蕨」",
+    "why": "用岐阜縣產蕨粉做嘅蕨餅，常溫食特別軟滑，黑蜜亦係店內煮。岐阜放送採訪時提到有時朝早已售罄，行古街見到有貨可以先買。",
+    "sources": [
+      {
+        "kind": "article",
+        "publisher": "岐阜放送・小沢典子",
+        "url": "https://www.zf-web.com/blog/ozawanoriko/post-499.html"
+      },
+      {
+        "kind": "article",
+        "publisher": "飛驒高山旅遊指南",
+        "url": "https://www.hidatakayama.or.jp/special/detail_290.html"
+      }
+    ]
+  },
+  {
+    "id": "tsuruga-marusanya",
+    "stop": "敦賀站西口・步行約三分鐘",
+    "dish": "刺身丼",
+    "why": "TBS 喺呢間站前店介紹過刺身丼，ケイト旅就拍到刺身定食。要出閘上二樓坐低食，轉車時間充裕先揀呢間。",
+    "sources": [
+      {
+        "kind": "video",
+        "publisher": "ケイト旅",
+        "url": "https://www.youtube.com/watch?v=rnYM-V-9sDw&t=837s"
+      },
+      {
+        "kind": "article",
+        "publisher": "TBS《バナナマンのせっかくグルメ!!》",
+        "url": "https://www.tbs.co.jp/sekkaku-g/oldv8/202405262/"
+      }
+    ]
+  }
+]

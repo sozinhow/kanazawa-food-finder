@@ -35,6 +35,7 @@ import type { City, FoodStop, Point, Restaurant } from "./model";
 import { foodStops } from "./stops";
 import { useGPS } from "./gps";
 import FoodMap from "./FoodMap";
+import { CuratedPicks, hasPickSource, PickSources } from "./CuratedPicks";
 import {
   AddFavourite,
   PersonalPlaces,
@@ -304,7 +305,7 @@ function Venue({
             食べログ（Tabelog）分店食評
             <ExternalLink />
           </a>
-          {r.video && (
+          {r.video && !hasPickSource(r.id, r.video.url) && (
             <a href={r.video.url} target="_blank" rel="noopener noreferrer">
               <Play />
               YouTube 實訪 · {r.video.label}
@@ -312,6 +313,7 @@ function Venue({
             </a>
           )}
         </div>
+        <PickSources id={r.id} />
         <details className="sources">
           <summary>資料及相片來源</summary>
           {r.sources.map((s) => (
@@ -346,6 +348,11 @@ function Venue({
     </Dialog>
   );
 }
+function currentView() {
+  const hash = window.location.hash.slice(1);
+  return hash === "picks" || hash === "saved" ? hash : "explore";
+}
+
 export default function App() {
   const gps = useGPS();
   const personal = usePersonalPlaces();
@@ -353,13 +360,24 @@ export default function App() {
     [radius, setRadius] = useState(500),
     [category, setCategory] = useState("全部"),
     [order, setOrder] = useState("距離");
-  const [library, setLibrary] = useState(false),
+  const [view, setView] = useState(currentView),
     [bookmarks, setSaved] = useState(initialFavourites),
     [selected, setSelected] = useState<string | null>(null),
     [locations, setLocations] = useState(false);
+  const library = view !== "explore";
   const [now, setNow] = useState(() => new Date()),
     [storageIssue, setStorageIssue] = useState(false),
     [pageSize, setPageSize] = useState(12);
+  useEffect(() => {
+    function followLink() {
+      setView(currentView());
+      setCategory("全部");
+      setSelected(null);
+      setLocations(false);
+    }
+    window.addEventListener("hashchange", followLink);
+    return () => window.removeEventListener("hashchange", followLink);
+  }, []);
   useEffect(() => {
     const refresh = (event: StorageEvent) => {
       if (event.key === storageKey || event.key === null)
@@ -462,7 +480,7 @@ export default function App() {
   }
   const closeDetails = useCallback(() => setSelected(null), []);
   function changeTab(favs: boolean) {
-    setLibrary(favs);
+    window.location.hash = favs ? "saved" : "explore";
     setCategory("全部");
   }
   const stale =
@@ -500,318 +518,354 @@ export default function App() {
         </div>
       </header>
       <main id="explore">
-        <section className="hero" aria-label="探索位置">
-          <div className="hero-copy">
-            <div className="hero-kicker">
-              <MapPin size={15} />
-              {area ? regions[area].roman + "  /  JAPAN" : "GPS LOCATION"}
-            </div>
-            <h1>{locationTitle}</h1>
-            <div className="hero-status">
-              <button className="mode" onClick={showLocations}>
-                <i className={live ? "live" : ""} />
-                {live ? (stale ? "上次 GPS 位置" : "即時 GPS") : "示範位置"}
-                <ChevronDown size={14} />
-              </button>
-              <span>
-                {live
-                  ? stale
-                    ? "等候更新"
-                    : gps.fix && Number.isFinite(gps.fix.accuracy)
-                      ? "精確度約 " + Math.round(gps.fix.accuracy) + " m"
-                      : "位置已更新"
-                  : "揀沿途車站或景點"}
-              </span>
-            </div>
-          </div>
-          <button className="gps-button" onClick={gps.useLive}>
-            <LocateFixed size={18} />
-            {gps.pending ? "正在定位" : live ? "更新位置" : "用我位置"}
-          </button>
-        </section>
-        {gps.message && (
-          <p className="gps-message" role="status">
-            <LocateFixed size={15} />
-            {gps.message}
-          </p>
+        {library && (
+          <nav className="library-views" aria-label="收藏頁面">
+            <a
+              href="#saved"
+              aria-current={view === "saved" ? "page" : undefined}
+            >
+              我嘅餐廳
+            </a>
+            <a
+              href="#picks"
+              aria-current={view === "picks" ? "page" : undefined}
+            >
+              值得收藏
+            </a>
+          </nav>
         )}
-        {storageIssue && (
+        {view === "picks" ? (
+          <CuratedPicks
+            catalog={rows}
+            saved={saved}
+            onToggle={toggle}
+            onDetails={setSelected}
+          />
+        ) : (
+          <>
+            <section className="hero" aria-label="探索位置">
+              <div className="hero-copy">
+                <div className="hero-kicker">
+                  <MapPin size={15} />
+                  {area ? regions[area].roman + "  /  JAPAN" : "GPS LOCATION"}
+                </div>
+                <h1>{locationTitle}</h1>
+                <div className="hero-status">
+                  <button className="mode" onClick={showLocations}>
+                    <i className={live ? "live" : ""} />
+                    {live ? (stale ? "上次 GPS 位置" : "即時 GPS") : "示範位置"}
+                    <ChevronDown size={14} />
+                  </button>
+                  <span>
+                    {live
+                      ? stale
+                        ? "等候更新"
+                        : gps.fix && Number.isFinite(gps.fix.accuracy)
+                          ? "精確度約 " + Math.round(gps.fix.accuracy) + " m"
+                          : "位置已更新"
+                      : "揀沿途車站或景點"}
+                  </span>
+                </div>
+              </div>
+              <button className="gps-button" onClick={gps.useLive}>
+                <LocateFixed size={18} />
+                {gps.pending ? "正在定位" : live ? "更新位置" : "用我位置"}
+              </button>
+            </section>
+            {gps.message && (
+              <p className="gps-message" role="status">
+                <LocateFixed size={15} />
+                {gps.message}
+              </p>
+            )}
+            {storageIssue && (
+              <p className="gps-message" role="status">
+                瀏覽器未能儲存收藏，本次瀏覽仍可使用。
+              </p>
+            )}
+            <div className="explorer">
+              <aside className="map-panel">
+                <div className="panel-head">
+                  <div>
+                    <MapIcon size={20} />
+                    <h2>美食地圖</h2>
+                  </div>
+                  <span className="map-label">FOOD MAP</span>
+                </div>
+                <FoodMap
+                  point={point}
+                  radius={radius}
+                  items={orderedHits}
+                  personalPins={personalPins}
+                  live={live}
+                  onSelect={setSelected}
+                />
+                <div className="range-box">
+                  <label>
+                    <Layers2 size={17} />
+                    搜尋半徑
+                  </label>
+                  <div className="range-options" aria-label="搜尋半徑">
+                    {radii.map((n) => (
+                      <button
+                        key={n}
+                        aria-pressed={n === radius}
+                        className={n === radius ? "chosen" : ""}
+                        onClick={() => setRadius(n)}
+                      >
+                        {prettyDistance(n)}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+                <div className="map-key">
+                  <span>
+                    <i className="key-position" />
+                    {live ? "GPS 位置" : "示範位置"}
+                  </span>
+                  <span>
+                    <i className="key-shop" />
+                    餐廳
+                  </span>
+                  <span className="key-distance">距離按直線計算</span>
+                </div>
+              </aside>
+              <section
+                className="listing"
+                aria-label={library ? "我的收藏" : "附近餐廳"}
+              >
+                <div className="list-head">
+                  <div>
+                    <h2>{library ? "我的收藏" : "附近餐廳"}</h2>
+                    <span className="count">{count} 間</span>
+                  </div>
+                  <label className="sort">
+                    <ListFilter size={17} />
+                    <select
+                      value={order}
+                      aria-label="餐廳排序"
+                      onChange={(e) => setOrder(e.target.value)}
+                    >
+                      <option value="距離">距離最近</option>
+                      <option value="推薦">推薦優先</option>
+                    </select>
+                    <ChevronDown size={14} />
+                  </label>
+                </div>
+                {library && (
+                  <AddFavourite
+                    catalog={rows}
+                    savedIds={saved}
+                    onSaveKnown={(id) => {
+                      if (!saved.includes(id)) toggle(id);
+                    }}
+                    places={personal.places}
+                    onAdd={personal.add}
+                  />
+                )}
+                <p className="list-note">
+                  只收錄食べログ分店總評高過 3.30 嘅餐廳。
+                </p>
+                <div className="filter-strip" aria-label="美食分類">
+                  {categories
+                    .filter(
+                      (c) =>
+                        c === "全部" ||
+                        c === category ||
+                        rows.some((r) => r.category === c) ||
+                        ownPlaces.some((p) => (p.category || "其他") === c),
+                    )
+                    .map((c) => (
+                      <button
+                        className={category === c ? "active" : ""}
+                        key={c}
+                        onClick={() => setCategory(c)}
+                        aria-pressed={category === c}
+                      >
+                        {c === "全部" && <SlidersHorizontal size={14} />} {c}
+                      </button>
+                    ))}
+                </div>
+                {library && (
+                  <p className="list-note">
+                    顯示所有已收藏餐廳，地圖標出搜尋範圍內嘅店。
+                  </p>
+                )}
+                {order === "推薦" && (
+                  <p className="list-note">
+                    先顯示你已收藏嘅店，再按地方特色同招牌菜排序。
+                  </p>
+                )}
+                {personal.storageWarning && (
+                  <p className="list-note" role="status">
+                    {personal.storageWarning}
+                  </p>
+                )}
+                {ownHits.length > 0 && (
+                  <PersonalPlaces
+                    places={ownHits}
+                    onRemove={personal.remove}
+                    origin={point}
+                    title={library ? "我加入嘅餐廳" : "我加入嘅附近餐廳"}
+                  />
+                )}
+                {[
+                  {
+                    title: library ? "已收藏嘅推介" : "我的心水",
+                    hits: knownSaved,
+                    offset: 0,
+                  },
+                  {
+                    title: "其他附近餐廳",
+                    hits: otherResults,
+                    offset: knownSaved.length,
+                  },
+                ].map(
+                  ({ title, hits, offset }) =>
+                    hits.length > 0 && (
+                      <section
+                        className="venue-group"
+                        key={title}
+                        aria-label={title}
+                      >
+                        {(library ||
+                          knownSaved.length > 0 ||
+                          ownHits.length > 0) && (
+                          <h3 className="group-title">
+                            {title} <small>{hits.length} 間</small>
+                          </h3>
+                        )}
+                        <div className="venue-list">
+                          {hits.slice(0, pageSize).map((r, index) => {
+                            const i = offset + index;
+                            const photo = photoFor(r),
+                              fav = saved.includes(r.id);
+                            return (
+                              <article key={r.id} className="venue-card">
+                                <button
+                                  className="card-main"
+                                  onClick={() => setSelected(r.id)}
+                                  aria-label={"查看" + r.name + "詳情"}
+                                >
+                                  <div className="card-photo">
+                                    {photo ? (
+                                      <img
+                                        src={"./" + photo.path}
+                                        alt=""
+                                        loading={i < 3 ? "eager" : "lazy"}
+                                      />
+                                    ) : (
+                                      <Utensils />
+                                    )}
+                                    <span className="map-number">{i + 1}</span>
+                                  </div>
+                                  <div className="card-copy">
+                                    <div className="card-meta">
+                                      <span className="food-type">
+                                        {r.category}
+                                      </span>
+                                      <span className="tabelog-score">
+                                        食べログ {r.tabelogRating.toFixed(2)}
+                                      </span>
+                                      <span className="distance">
+                                        <Navigation size={12} />
+                                        {prettyDistance(r.distance)}
+                                      </span>
+                                    </div>
+                                    <h3>{r.name}</h3>
+                                    <p className="card-dishes">
+                                      {r.specialties.slice(0, 2).join("・")}
+                                    </p>
+                                    <div className="card-foot">
+                                      <HoursBadge r={r} now={now} />
+                                      {r.price && (
+                                        <span className="card-price">
+                                          {r.price}
+                                        </span>
+                                      )}
+                                    </div>
+                                  </div>
+                                </button>
+                                <button
+                                  className={
+                                    "bookmark " + (fav ? "selected" : "")
+                                  }
+                                  onClick={() => toggle(r.id)}
+                                  aria-pressed={fav}
+                                  aria-label={
+                                    (fav ? "取消收藏" : "收藏") + r.name
+                                  }
+                                >
+                                  <Bookmark
+                                    size={19}
+                                    fill={fav ? "currentColor" : "none"}
+                                  />
+                                </button>
+                              </article>
+                            );
+                          })}
+                        </div>
+                      </section>
+                    ),
+                )}
+                {!count && (
+                  <div className="empty">
+                    <span>{library ? <Heart /> : <Compass />}</span>
+                    <h3>
+                      {library
+                        ? savedCount
+                          ? "呢個分類未有收藏"
+                          : "未有收藏餐廳"
+                        : "附近未有符合條件嘅餐廳"}
+                    </h3>
+                    <p>
+                      {library
+                        ? "可以喺上面搜尋店名、貼分店連結，或者撳附近餐廳旁邊嘅書籤。"
+                        : live && !nearCity
+                          ? "可揀沿途車站或景點，預覽當區嘅食べログ餐廳。"
+                          : "可以試吓放大搜尋半徑，或者睇其他分類。"}
+                    </p>
+                    <button
+                      className="outline-button"
+                      onClick={() => {
+                        if (library) changeTab(false);
+                        else if (live && !nearCity) showLocations();
+                        else {
+                          setCategory("全部");
+                          setRadius(2000);
+                          if (radius === 2000 && category === "全部")
+                            showLocations();
+                        }
+                      }}
+                    >
+                      {library
+                        ? "附近探索"
+                        : live && !nearCity
+                          ? "揀示範位置"
+                          : radius === 2000 && category === "全部"
+                            ? "切換位置"
+                            : "顯示 2 km 內全部餐廳"}
+                    </button>
+                  </div>
+                )}
+                {(knownSaved.length > pageSize ||
+                  otherResults.length > pageSize) && (
+                  <button
+                    className="more"
+                    onClick={() => setPageSize((n) => n + 12)}
+                  >
+                    顯示更多餐廳 <ChevronDown size={16} />
+                  </button>
+                )}
+              </section>
+            </div>
+          </>
+        )}
+        {view === "picks" && storageIssue && (
           <p className="gps-message" role="status">
             瀏覽器未能儲存收藏，本次瀏覽仍可使用。
           </p>
         )}
-        <div className="explorer">
-          <aside className="map-panel">
-            <div className="panel-head">
-              <div>
-                <MapIcon size={20} />
-                <h2>美食地圖</h2>
-              </div>
-              <span className="map-label">FOOD MAP</span>
-            </div>
-            <FoodMap
-              point={point}
-              radius={radius}
-              items={orderedHits}
-              personalPins={personalPins}
-              live={live}
-              onSelect={setSelected}
-            />
-            <div className="range-box">
-              <label>
-                <Layers2 size={17} />
-                搜尋半徑
-              </label>
-              <div className="range-options" aria-label="搜尋半徑">
-                {radii.map((n) => (
-                  <button
-                    key={n}
-                    aria-pressed={n === radius}
-                    className={n === radius ? "chosen" : ""}
-                    onClick={() => setRadius(n)}
-                  >
-                    {prettyDistance(n)}
-                  </button>
-                ))}
-              </div>
-            </div>
-            <div className="map-key">
-              <span>
-                <i className="key-position" />
-                {live ? "GPS 位置" : "示範位置"}
-              </span>
-              <span>
-                <i className="key-shop" />
-                餐廳
-              </span>
-              <span className="key-distance">距離按直線計算</span>
-            </div>
-          </aside>
-          <section
-            className="listing"
-            aria-label={library ? "我的收藏" : "附近餐廳"}
-          >
-            <div className="list-head">
-              <div>
-                <h2>{library ? "我的收藏" : "附近餐廳"}</h2>
-                <span className="count">{count} 間</span>
-              </div>
-              <label className="sort">
-                <ListFilter size={17} />
-                <select
-                  value={order}
-                  aria-label="餐廳排序"
-                  onChange={(e) => setOrder(e.target.value)}
-                >
-                  <option value="距離">距離最近</option>
-                  <option value="推薦">推薦優先</option>
-                </select>
-                <ChevronDown size={14} />
-              </label>
-            </div>
-            {library && (
-              <AddFavourite
-                catalog={rows}
-                savedIds={saved}
-                onSaveKnown={(id) => {
-                  if (!saved.includes(id)) toggle(id);
-                }}
-                places={personal.places}
-                onAdd={personal.add}
-              />
-            )}
-            <p className="list-note">
-              只收錄食べログ分店總評高過 3.30 嘅餐廳。
-            </p>
-            <div className="filter-strip" aria-label="美食分類">
-              {categories
-                .filter(
-                  (c) =>
-                    c === "全部" ||
-                    c === category ||
-                    rows.some((r) => r.category === c) ||
-                    ownPlaces.some((p) => (p.category || "其他") === c),
-                )
-                .map((c) => (
-                  <button
-                    className={category === c ? "active" : ""}
-                    key={c}
-                    onClick={() => setCategory(c)}
-                    aria-pressed={category === c}
-                  >
-                    {c === "全部" && <SlidersHorizontal size={14} />} {c}
-                  </button>
-                ))}
-            </div>
-            {library && (
-              <p className="list-note">
-                顯示所有已收藏餐廳，地圖標出搜尋範圍內嘅店。
-              </p>
-            )}
-            {order === "推薦" && (
-              <p className="list-note">
-                先顯示你已收藏嘅店，再按地方特色同招牌菜排序。
-              </p>
-            )}
-            {personal.storageWarning && (
-              <p className="list-note" role="status">
-                {personal.storageWarning}
-              </p>
-            )}
-            {ownHits.length > 0 && (
-              <PersonalPlaces
-                places={ownHits}
-                onRemove={personal.remove}
-                origin={point}
-                title={library ? "我加入嘅餐廳" : "我加入嘅附近餐廳"}
-              />
-            )}
-            {[
-              {
-                title: library ? "已收藏嘅推介" : "我的心水",
-                hits: knownSaved,
-                offset: 0,
-              },
-              {
-                title: "其他附近餐廳",
-                hits: otherResults,
-                offset: knownSaved.length,
-              },
-            ].map(
-              ({ title, hits, offset }) =>
-                hits.length > 0 && (
-                  <section
-                    className="venue-group"
-                    key={title}
-                    aria-label={title}
-                  >
-                    {(library ||
-                      knownSaved.length > 0 ||
-                      ownHits.length > 0) && (
-                      <h3 className="group-title">
-                        {title} <small>{hits.length} 間</small>
-                      </h3>
-                    )}
-                    <div className="venue-list">
-                      {hits.slice(0, pageSize).map((r, index) => {
-                        const i = offset + index;
-                        const photo = photoFor(r),
-                          fav = saved.includes(r.id);
-                        return (
-                          <article key={r.id} className="venue-card">
-                            <button
-                              className="card-main"
-                              onClick={() => setSelected(r.id)}
-                              aria-label={"查看" + r.name + "詳情"}
-                            >
-                              <div className="card-photo">
-                                {photo ? (
-                                  <img
-                                    src={"./" + photo.path}
-                                    alt=""
-                                    loading={i < 3 ? "eager" : "lazy"}
-                                  />
-                                ) : (
-                                  <Utensils />
-                                )}
-                                <span className="map-number">{i + 1}</span>
-                              </div>
-                              <div className="card-copy">
-                                <div className="card-meta">
-                                  <span className="food-type">
-                                    {r.category}
-                                  </span>
-                                  <span className="tabelog-score">
-                                    食べログ {r.tabelogRating.toFixed(2)}
-                                  </span>
-                                  <span className="distance">
-                                    <Navigation size={12} />
-                                    {prettyDistance(r.distance)}
-                                  </span>
-                                </div>
-                                <h3>{r.name}</h3>
-                                <p className="card-dishes">
-                                  {r.specialties.slice(0, 2).join("・")}
-                                </p>
-                                <div className="card-foot">
-                                  <HoursBadge r={r} now={now} />
-                                  {r.price && (
-                                    <span className="card-price">
-                                      {r.price}
-                                    </span>
-                                  )}
-                                </div>
-                              </div>
-                            </button>
-                            <button
-                              className={"bookmark " + (fav ? "selected" : "")}
-                              onClick={() => toggle(r.id)}
-                              aria-pressed={fav}
-                              aria-label={(fav ? "取消收藏" : "收藏") + r.name}
-                            >
-                              <Bookmark
-                                size={19}
-                                fill={fav ? "currentColor" : "none"}
-                              />
-                            </button>
-                          </article>
-                        );
-                      })}
-                    </div>
-                  </section>
-                ),
-            )}
-            {!count && (
-              <div className="empty">
-                <span>{library ? <Heart /> : <Compass />}</span>
-                <h3>
-                  {library
-                    ? savedCount
-                      ? "呢個分類未有收藏"
-                      : "未有收藏餐廳"
-                    : "附近未有符合條件嘅餐廳"}
-                </h3>
-                <p>
-                  {library
-                    ? "可以喺上面搜尋店名、貼分店連結，或者撳附近餐廳旁邊嘅書籤。"
-                    : live && !nearCity
-                      ? "可揀沿途車站或景點，預覽當區嘅食べログ餐廳。"
-                      : "可以試吓放大搜尋半徑，或者睇其他分類。"}
-                </p>
-                <button
-                  className="outline-button"
-                  onClick={() => {
-                    if (library) changeTab(false);
-                    else if (live && !nearCity) showLocations();
-                    else {
-                      setCategory("全部");
-                      setRadius(2000);
-                      if (radius === 2000 && category === "全部")
-                        showLocations();
-                    }
-                  }}
-                >
-                  {library
-                    ? "附近探索"
-                    : live && !nearCity
-                      ? "揀示範位置"
-                      : radius === 2000 && category === "全部"
-                        ? "切換位置"
-                        : "顯示 2 km 內全部餐廳"}
-                </button>
-              </div>
-            )}
-            {(knownSaved.length > pageSize ||
-              otherResults.length > pageSize) && (
-              <button
-                className="more"
-                onClick={() => setPageSize((n) => n + 12)}
-              >
-                顯示更多餐廳 <ChevronDown size={16} />
-              </button>
-            )}
-          </section>
-        </div>
         <footer>
           <span>
             <BookOpen size={16} />

@@ -1,0 +1,170 @@
+.curated-picks {
+  min-width: 0;
+  margin-block: 20px;
+}
+.picks-heading,
+.picks-region,
+.pick-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.picks-heading {
+  margin-bottom: 14px;
+}
+.picks-heading h2 {
+  color: var(--ink);
+  font:
+    700 clamp(1.4rem, 3vw, 1.8rem) / 1.3 "Songti TC",
+    "Noto Serif TC",
+    "PMingLiU",
+    serif;
+}
+.picks-heading p,
+.picks-region {
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+.picks-heading p {
+  margin-top: 4px;
+}
+.picks-region select {
+  min-height: 44px;
+  padding: 4px 8px;
+  border: 1px solid var(--rule);
+  border-radius: 7px;
+  background: #fffefa;
+  color: var(--ink);
+  font-size: 16px;
+}
+.picks-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 12px;
+}
+.pick-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(15px, 2.2vw, 22px);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: #fffefa;
+}
+.pick-location,
+.pick-bookmark,
+.pick-links a,
+.pick-card-foot a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.pick-location {
+  padding-right: 72px;
+  min-height: 24px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+.pick-location svg,
+.pick-links svg {
+  flex-shrink: 0;
+}
+.pick-bookmark {
+  position: absolute;
+  right: 7px;
+  top: 5px;
+  padding: 6px 9px;
+  min-height: 44px;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.pick-bookmark[aria-pressed="true"],
+.pick-bookmark:hover,
+.pick-card h3 button:hover {
+  color: var(--red);
+}
+.pick-card h3 {
+  margin: 5px 0;
+  color: var(--ink);
+  font:
+    700 clamp(1.22rem, 2vw, 1.55rem) / 1.45 "Songti TC",
+    "Noto Serif TC",
+    "PMingLiU",
+    serif;
+}
+.pick-card h3 button {
+  display: inline;
+  min-height: 44px;
+  padding: 2px 0;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.pick-card h3 svg {
+  margin-left: 4px;
+  color: var(--muted);
+}
+.pick-dish {
+  display: block;
+  color: var(--red);
+  font-size: 0.95rem;
+}
+.pick-card .pick-why,
+.pick-detail .pick-why {
+  margin: 6px 0;
+  color: #444a43;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.pick-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.pick-links li {
+  min-width: 0;
+  max-width: 100%;
+}
+.pick-links a,
+.pick-card-foot a {
+  min-height: 44px;
+  max-width: 100%;
+  color: var(--ink);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.pick-links a span {
+  text-decoration: underline;
+  text-decoration-color: #bcbdb3;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.pick-links a:hover,
+.pick-card-foot a:hover {
+  color: var(--red);
+}
+.pick-card-foot {
+  margin-top: auto;
+  padding-top: 2px;
+  border-top: 1px solid var(--rule);
+}
+.pick-card-foot .pick-rating {
+  color: #744821;
+  font-variant-numeric: tabular-nums;
+}
+.pick-detail {
+  margin-block: 17px;
+  padding: 14px 16px;
+  border-left: 3px solid var(--red);
+  background: #f8f5ed;
+}
+.pick-detail h3 {
+  margin: 0 0 6px;
+}

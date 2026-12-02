@@ -1,0 +1,130 @@
+{
+  "croquette": {
+    "title": "File:Korokke a0.jpg",
+    "credit": "CYAN",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Korokke_a0.jpg",
+    "path": "images/croquette.webp"
+  },
+  "sushi": {
+    "title": "File:Salmon nigirizushi in Japan.jpg",
+    "credit": "ノボホショコロトソ",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Salmon_nigirizushi_in_Japan.jpg",
+    "path": "images/sushi.webp"
+  },
+  "seafood": {
+    "title": "File:Kaisendon 001.jpg",
+    "credit": "https://www.pxfuel.com/ja/free-photo-ojihe",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaisendon_001.jpg",
+    "path": "images/seafood.webp"
+  },
+  "ramen": {
+    "title": "File:Miso Ramen @ Oyaji @ Machida (14018896939).jpg",
+    "credit": "Guilhem Vellut from Annecy, France",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Miso_Ramen_@_Oyaji_@_Machida_(14018896939).jpg",
+    "path": "images/ramen.webp"
+  },
+  "blackramen": {
+    "title": "File:Toyama Black Daiki.jpg",
+    "credit": "Totti",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyama_Black_Daiki.jpg",
+    "path": "images/blackramen.webp"
+  },
+  "ice": {
+    "title": "File:Matcha ice cream shiratama.jpg",
+    "credit": "Japanit matcha",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Matcha_ice_cream_shiratama.jpg",
+    "path": "images/ice.webp"
+  },
+  "curry": {
+    "title": "File:Kanazawa Curry (31151752452).jpg",
+    "credit": "pelican from Tokyo, Japan",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kanazawa_Curry_(31151752452).jpg",
+    "path": "images/curry.webp"
+  },
+  "eel": {
+    "title": "File:Unadon at an unagi restaurant in Tsukiji by ayustety.jpg",
+    "credit": "ayustety from Unagi restaurant, Miyagawa Honten in Tsukiji, Tokyo.",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Unadon_at_an_unagi_restaurant_in_Tsukiji_by_ayustety.jpg",
+    "path": "images/eel.webp"
+  },
+  "hanton": {
+    "title": "File:Hanton-rice.JPG",
+    "credit": "Katamakura",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanton-rice.JPG",
+    "path": "images/hanton.webp"
+  },
+  "beef": {
+    "title": "File:Sushi, Hida Beef.jpg",
+    "credit": "Miyuki Meinaka",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sushi,_Hida_Beef.jpg",
+    "path": "images/beef.webp"
+  },
+  "sweet": {
+    "title": "File:Tokyo Parfait - lots of matcha with adzuki hidden on the bottom. (14226988754).jpg",
+    "credit": "Arnold Gatilao from Oakland, CA, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Parfait_-_lots_of_matcha_with_adzuki_hidden_on_the_bottom._(14226988754).jpg",
+    "path": "images/sweet.webp"
+  },
+  "japanese": {
+    "title": "File:Japanese set meal with tonkatsu.jpg",
+    "credit": "Betsylavolette",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Japanese_set_meal_with_tonkatsu.jpg",
+    "path": "images/japanese.webp"
+  },
+  "treat": {
+    "title": "File:Mitarashi dango by denver935.jpg",
+    "credit": "denver935",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mitarashi_dango_by_denver935.jpg",
+    "path": "images/treat.webp"
+  },
+  "soba": {
+    "title": "File:Zaru soba by spinachdip.jpg",
+    "credit": "spinachdip from Minamikiso, Nagano",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zaru_soba_by_spinachdip.jpg",
+    "path": "images/soba.webp"
+  },
+  "sashimi": {
+    "title": "File:Sashimi Moriawase (13822047473).jpg",
+    "credit": "LeonardKong",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sashimi_Moriawase_(13822047473).jpg",
+    "path": "images/sashimi.webp"
+  },
+  "tofu": {
+    "title": "File:Agedashi tofu, fried tofu with broth.jpg",
+    "credit": "HungryHuy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Agedashi_tofu,_fried_tofu_with_broth.jpg",
+    "path": "images/tofu.webp"
+  }
+}

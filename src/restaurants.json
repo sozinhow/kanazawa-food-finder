@@ -1,0 +1,8382 @@
+[
+  {
+    "id": "kanazawa-morimori",
+    "name": "Morimori 壽司",
+    "ja": "もりもり寿し 近江町市場ふれあい館店",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.5712419,
+    "lng": 136.65753,
+    "specialties": [
+      "北陸五貫盛合",
+      "牡丹蝦・海膽・拖羅三貫"
+    ],
+    "note": "想一次試幾款北陸魚貝，可以揀五貫盛合。呢間喺ふれあい館，市場入面另有一間同名分店。",
+    "price": "午餐約 ¥3,000–3,999（食客紀錄）",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "17:30"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "17:30"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "10:00",
+          "17:30"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "17:30"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "17:30"
+        ]
+      ]
+    },
+    "hoursNote": "星期二休息，17:20 截單。",
+    "sources": [
+      {
+        "label": "近江町市場分店介紹",
+        "url": "https://ohmicho-ichiba.com/gourmet/shop73402/"
+      },
+      {
+        "label": "MapFan 分店位置",
+        "url": "https://mapfan.com/spots/S5CAA%2CJ%2CWD4XD0"
+      },
+      {
+        "label": "食べログ食客預算",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17013177/"
+      },
+      {
+        "label": "Mapion｜近江町ふれあい館位置",
+        "url": "https://www.mapion.co.jp/phonebook/M51015/17201/147830755_ipcbl/"
+      },
+      {
+        "label": "金沢日和｜兩間近江町分店營業時間",
+        "url": "https://www.kanazawabiyori.com/special/morimorisushimatome.html"
+      }
+    ],
+    "photoPage": "https://ohmicho-ichiba.com/gourmet/shop73402/",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17013177/",
+    "video": {
+      "label": "近江町兩間 Morimori 實訪",
+      "url": "https://www.youtube.com/watch?v=d3cOD7GU9Fs"
+    },
+    "priority": 3
+  },
+  {
+    "id": "kanazawa-croquette",
+    "name": "近江町可樂餅",
+    "ja": "近江町コロッケ",
+    "city": "金澤",
+    "category": "小食",
+    "lat": 36.5714036,
+    "lng": 136.6562424,
+    "specialties": [
+      "甜蝦可樂餅",
+      "蟹肉可樂餅"
+    ],
+    "note": "想邊逛邊試幾間店，可以先買一個甜蝦可樂餅，同伴再揀蟹肉口味分嚟食。請喺店方指定範圍享用。",
+    "price": "每個約 ¥250–480",
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    },
+    "hoursNote": "元旦休息，售完提早關門。",
+    "sources": [
+      {
+        "label": "近江町可樂餅官方",
+        "url": "https://daiya-net.co.jp/"
+      },
+      {
+        "label": "石川縣觀光聯盟實訪",
+        "url": "https://www.hot-ishikawa.jp/blog/detail_294.html"
+      },
+      {
+        "label": "Google Maps 分店位置",
+        "url": "https://www.google.co.jp/maps/place/%E8%BF%91%E6%B1%9F%E7%94%BA%E3%82%B3%E3%83%AD%E3%83%83%E3%82%B1/%4036.5714036%2C136.6540537%2C17z/data%3D%213m1%214b1%214m5%213m4%211s0x5ff833704b6d6eb9%3A0x84a09b52e35f6f40%218m2%213d36.5714036%214d136.6562424?hl=ja&shorturl=1"
+      }
+    ],
+    "photoPage": "https://daiya-net.co.jp/",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17003147/",
+    "video": {
+      "label": "気ままにグルメ道｜金澤市場小食實訪",
+      "url": "https://www.youtube.com/watch?v=phurAeS_KBE"
+    },
+    "priority": 3
+  },
+  {
+    "id": "kanazawa-taiga",
+    "name": "麺屋大河",
+    "ja": "麺屋大河 本店",
+    "city": "金澤",
+    "category": "拉麵",
+    "lat": 36.578821,
+    "lng": 136.6523,
+    "specialties": [
+      "味噌拉麵",
+      "墨汁黑味噌拉麵"
+    ],
+    "note": "第一次食可試原味味噌，想比較墨汁帶出嘅鮮味，就揀黑味噌。由金澤站東口行過去最方便。",
+    "price": "味噌拉麵 ¥1,080，特製 ¥1,630",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": "不定休。午市截單 14:30，晚市截單 22:30，材料賣完可能提早收。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會拉麵實訪",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/article/detail_578.html"
+      },
+      {
+        "label": "金沢日和店舖地圖",
+        "url": "https://www.kanazawabiyori.com/spot/spot_28426.html"
+      },
+      {
+        "label": "食べログ店舖資料",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17007507/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/article/detail_578.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17007507/",
+    "video": {
+      "label": "らーめん屋探訪｜麺屋大河",
+      "url": "https://www.youtube.com/watch?v=ZsCY8Tehy0c"
+    },
+    "priority": 3
+  },
+  {
+    "id": "kanazawa-otsuka",
+    "name": "Grill Otsuka",
+    "ja": "グリルオーツカ",
+    "city": "金澤",
+    "category": "洋食",
+    "lat": 36.561916363,
+    "lng": 136.651946919,
+    "specialties": [
+      "Hanton Rice（金澤蛋包炸物飯）"
+    ],
+    "note": "想試金澤老派洋食可以嚟食 Hanton Rice，一碟有蛋、炸物、番茄飯同他他醬。記得預留午市時間。",
+    "price": "每人約 ¥1,000–1,999（食客紀錄）",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:20"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:20"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "15:20"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "11:00",
+          "15:20"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:20"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:20"
+        ]
+      ]
+    },
+    "hoursNote": "14:45 截單。星期三公眾假期照開，改星期四休息，每月另有臨時休息。",
+    "sources": [
+      {
+        "label": "るるぶ店舖介紹及座標",
+        "url": "https://rurubu.jp/andmore/spot/80016636"
+      },
+      {
+        "label": "食べログ店舖資料及食客預算",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17000706/"
+      }
+    ],
+    "photoPage": "https://rurubu.jp/andmore/spot/80016636",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000706/",
+    "video": {
+      "label": "宮崎由加的石川旅｜Grill Otsuka",
+      "url": "https://www.youtube.com/watch?v=TkuuYnn7wsQ"
+    },
+    "priority": 3
+  },
+  {
+    "id": "kanazawa-20003",
+    "name": "市之藏・近江町店",
+    "ja": "近江町・海鮮市場料理 市の蔵",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.5715544,
+    "lng": 136.6559225,
+    "specialties": [
+      "甲羅燒蟹膏",
+      "時令魚定食"
+    ],
+    "note": "喺近江町いちば館二樓食午飯，想加一味可以試蟹甲羅燒。",
+    "price": "人均參考 ¥3,000–5,000",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "21:30 截單。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20003.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20003.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17004576/",
+    "video": null,
+    "priority": 3
+  },
+  {
+    "id": "kanazawa-20004",
+    "name": "近江町食堂",
+    "ja": "近江町食堂",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.5710992,
+    "lng": 136.655827,
+    "specialties": [
+      "市場時令海鮮"
+    ],
+    "note": "市場內由昭和初年開到今日嘅食堂，適合坐低慢慢食當季魚鮮。",
+    "price": "午市約 ¥1,500，晚市約 ¥2,500",
+    "hours": {
+      "0": [
+        [
+          "10:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "午市 14:30 截單，晚市關門前半小時截單。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20004.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20004.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000046/",
+    "video": {
+      "label": "近江町食堂｜市場海鮮丼實訪",
+      "url": "https://www.youtube.com/watch?v=1nlQW8ADjk4"
+    },
+    "priority": 3
+  },
+  {
+    "id": "kanazawa-20010",
+    "name": "八兆屋・駅之藏",
+    "ja": "地酒と手造り料理 八兆屋・駅の蔵(えきのくら)",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.5784309,
+    "lng": 136.6472214,
+    "specialties": [
+      "白糸蕎麥麵",
+      "能登牛扒"
+    ],
+    "note": "喺金澤站「あんと西」三樓，想搭車前食加賀蔬菜或者蕎麥麵可以揀呢間。",
+    "price": "午市 ¥780 起，晚市約 ¥3,000–5,000",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": "22:30 截單。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20010.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20010.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000990/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-20013",
+    "name": "茶房柳庵",
+    "ja": "金澤しつらえ",
+    "city": "金澤",
+    "category": "甜品",
+    "lat": 36.5726601,
+    "lng": 136.6665402,
+    "specialties": [
+      "茶房日式甜點"
+    ],
+    "note": "行東茶屋街時可上金澤しつらえ二樓，坐低食甜品，從樓上望返街景。",
+    "price": "日間食客人均參考 ¥1,000–1,999",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": "茶房 16:30 截單，元旦休息。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20013.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17009440/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20013.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17009440/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-20014",
+    "name": "金澤味噌拉麵 秀",
+    "ja": "金澤味噌らぁめん秀",
+    "city": "金澤",
+    "category": "拉麵",
+    "lat": 36.5585691,
+    "lng": 136.6828951,
+    "specialties": [
+      "炙燒加賀味噌拉麵"
+    ],
+    "note": "味噌先用鐵器炙燒，鍾意味噌香同濃湯可以留低呢間。",
+    "price": "店方刊載 ¥680 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": "公眾假期至 22:00，不定休。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20014.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20014.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17008373/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-20015",
+    "name": "金澤屋珈琲店 本店",
+    "ja": "金澤屋珈琲店 本店",
+    "city": "金澤",
+    "category": "甜品",
+    "lat": 36.5686496,
+    "lng": 136.6584936,
+    "specialties": [
+      "自家烘焙咖啡",
+      "自家製蛋糕"
+    ],
+    "note": "金澤城黑門口旁邊嘅町家咖啡店，想休息，可以叫杯手沖配一件蛋糕。",
+    "price": "咖啡 ¥650 起，蛋糕套餐 ¥950",
+    "hours": null,
+    "hoursNote": "冬季 12/1–2/15 為 09:00–17:00，其餘日子至 17:30。星期二及三休息，假期照開。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20015.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20015.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17007579/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-20026",
+    "name": "旬彩和食 口福",
+    "ja": "旬彩和食 口福",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.5714879,
+    "lng": 136.6558772,
+    "specialties": [
+      "海鮮三吃飯",
+      "海鮮丼"
+    ],
+    "note": "午市可以試海鮮三吃飯，鍾意慢慢食嘅話，晚市另有加賀會席。",
+    "price": "廚師發辦套餐 ¥3,500 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "星期二如遇公眾假期照開，晚市 21:30 截單。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20026.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20026.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17004296/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-20028",
+    "name": "市之藏・片町店",
+    "ja": "海鮮市場料理 市の蔵・片町店",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.55944,
+    "lng": 136.652089,
+    "specialties": [
+      "炭燒活蟹",
+      "金澤關東煮"
+    ],
+    "note": "喺片町想食蟹，可以先睇水槽，再選刺身或者炭燒。",
+    "price": "人均參考 ¥3,000–5,000",
+    "hours": {
+      "0": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": "公眾假期 16:00 開始。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20028.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20028.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17015431/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-20029",
+    "name": "長八・金澤站前店",
+    "ja": "寿しと手造り料理 長八・金沢駅前店",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.577169,
+    "lng": 136.650866,
+    "specialties": [
+      "押壽司",
+      "能登牛料理"
+    ],
+    "note": "由金澤站鼓門出嚟就近。想試握壽司以外嘅做法，亦可以叫押壽司。",
+    "price": "午市 ¥990 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": "22:30 截單。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20029.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20029.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17008872/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-20031",
+    "name": "六角堂鐵板燒",
+    "ja": "ステーキ 六角堂",
+    "city": "金澤",
+    "category": "牛肉",
+    "lat": 36.5701116,
+    "lng": 136.6698533,
+    "specialties": [
+      "鐵板牛扒"
+    ],
+    "note": "揀鐵板前嘅座位，可以睇師傅按你鍾意嘅熟度煎牛扒。",
+    "price": "午市 ¥3,300 起，晚市 ¥6,600 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "假日午市至 15:30，午市最遲入座平日 14:00、假日 14:30，晚市 20:30。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20031.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20031.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000063/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-20039",
+    "name": "箔一 東山店",
+    "ja": "箔一 東山店",
+    "city": "金澤",
+    "category": "甜品",
+    "lat": 36.5723404,
+    "lng": 136.6664913,
+    "specialties": [
+      "金箔雪糕"
+    ],
+    "note": "舊錢湯改成嘅店舖，東茶屋街行攰咗可以試鋪上一整塊金箔嘅雪糕。",
+    "price": "日間食客人均參考 ¥1,000–1,999",
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": "所列為金箔雪糕供應時間，商店營業至 18:00。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20039.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17008262/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20039.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17008262/",
+    "video": {
+      "label": "気ままにグルメ道｜東山店實訪",
+      "url": "https://www.youtube.com/watch?v=phurAeS_KBE"
+    },
+    "priority": 3
+  },
+  {
+    "id": "kanazawa-20042",
+    "name": "麺や 神やぐら",
+    "ja": "麺や 神やぐら",
+    "city": "金澤",
+    "category": "拉麵",
+    "lat": 36.5732596,
+    "lng": 136.6408723,
+    "specialties": [
+      "自家製極粗麵",
+      "堆高蔬菜拉麵"
+    ],
+    "note": "想食粗麵同大份蔬菜，可以試佢嘅醬油湯底拉麵。",
+    "price": "店方刊載 ¥750 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": "不定休，出發前可查店方公告。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20042.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_20042.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17005345/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50070",
+    "name": "兼六亭",
+    "ja": "兼六亭",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.5635049,
+    "lng": 136.661768,
+    "specialties": [
+      "治部煮御膳",
+      "治部蕎麥麵"
+    ],
+    "note": "兼六園入面可以坐低望住噴水池食治部煮。想食早餐要預約。",
+    "price": "治部煮御膳 ¥3,300 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "14:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "14:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "14:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "14:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "14:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "14:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "14:00"
+        ]
+      ]
+    },
+    "hoursNote": "所列為午市，咖啡時段 09:00–16:00，不定休。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50070.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50070.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17003689/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50090",
+    "name": "弁吉蟹料理",
+    "ja": "かにの居酒屋 弁吉",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.6115964,
+    "lng": 136.6023517,
+    "specialties": [
+      "水煮松葉蟹",
+      "烤蟹"
+    ],
+    "note": "去金澤港大野想食即煮松葉蟹，放題同套餐最好先打電話預約。",
+    "price": "水煮蟹放題 ¥5,500（未稅）",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "年末年始休息。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50090.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50090.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000669/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50112",
+    "name": "時雨亭",
+    "ja": "時雨亭",
+    "city": "金澤",
+    "category": "甜品",
+    "lat": 36.5619623,
+    "lng": 136.6614783,
+    "specialties": [
+      "抹茶配上生菓子",
+      "煎茶配和菓子"
+    ],
+    "note": "遊兼六園中段可以喺茶亭飲茶，想試細緻嘅生菓子可揀抹茶組合。",
+    "price": "抹茶配菓子 ¥1,000，煎茶配菓子 ¥500",
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ]
+    },
+    "hoursNote": "最後接待 16:00，12/29–1/3 休息。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50112.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50112.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000832/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50121",
+    "name": "魚半・武家屋敷店",
+    "ja": "魚半 武家屋敷店",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.5641059,
+    "lng": 136.6526324,
+    "specialties": [
+      "海鮮丼"
+    ],
+    "note": "行完長町武家屋敷，可以喺呢間家庭經營嘅店食碗時令海鮮丼。",
+    "price": "午市海鮮丼 ¥1,080 起",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "晚市 21:00 截單。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50121.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50121.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000340/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50134",
+    "name": "越山甘清堂",
+    "ja": "越山甘清堂",
+    "city": "金澤",
+    "category": "甜品",
+    "lat": 36.5714239,
+    "lng": 136.6618478,
+    "specialties": [
+      "金城卷",
+      "上生菓子"
+    ],
+    "note": "想試金澤茶席菓子可以由金城卷入手，同場亦有咖啡座。",
+    "price": "店舖刊載預算 ¥1,000–3,000",
+    "hours": {
+      "0": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "1": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "2": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ]
+    },
+    "hoursNote": "此為菓子店時間，咖啡座 10:30–18:30。星期三如遇假期照開。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50134.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50134.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17013768/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50142",
+    "name": "金城樓",
+    "ja": "金城樓",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.5703489,
+    "lng": 136.6642517,
+    "specialties": [
+      "料亭午膳"
+    ],
+    "note": "百年料亭亦提供午膳，想慢慢食一餐可以預先向店方查詢。",
+    "price": "午膳 ¥7,500 起",
+    "hours": null,
+    "hoursNote": "店方頁面未列用餐時段，出發前請查詢。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50142.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50142.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000372/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50144",
+    "name": "寶生壽司",
+    "ja": "宝生寿し",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.6130065,
+    "lng": 136.6055902,
+    "specialties": [
+      "地魚握壽司",
+      "蝦貝壽司"
+    ],
+    "note": "去港區可以按當日來貨試地魚、蝦同貝類，亦有石川地酒。",
+    "price": "午市約 ¥1,620–5,400",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "星期三假期改翌日休，另有每月連休及年末年始休業。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50144.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50144.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000018/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50230",
+    "name": "小立庵",
+    "ja": "小立庵",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.5520731,
+    "lng": 136.6752112,
+    "specialties": [
+      "金澤治部蕎麥麵"
+    ],
+    "note": "前身係尼寺，店內石磨白山鳥越蕎麥，想試本地做法可揀治部蕎麥麵。",
+    "price": "每人約 ¥1,100–2,200",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "14:30"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ]
+    },
+    "hoursNote": "一般 14:30 截單，不定休。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50230.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50230.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000736/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50237",
+    "name": "赤玉本店",
+    "ja": "赤玉本店",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.5596744,
+    "lng": 136.651758,
+    "specialties": [
+      "金澤關東煮"
+    ],
+    "note": "想試金澤式關東煮可以早啲到，湯料如果賣晒，店舖可能會提早收。",
+    "price": "日間食客人均參考 ¥4,000–4,999",
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "15:00"
+        ],
+        [
+          "16:00",
+          "22:00"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "12:00",
+          "15:00"
+        ],
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "15:00"
+        ],
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "15:00"
+        ],
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "15:00"
+        ],
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "15:00"
+        ],
+        [
+          "16:00",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": "假日晚上至 22:00，星期一假期有機會照開。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50237.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17000401/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50237.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000401/",
+    "video": {
+      "label": "金澤飲食散步｜赤玉本店",
+      "url": "https://www.youtube.com/watch?v=Xok683yuYnM"
+    },
+    "priority": 3
+  },
+  {
+    "id": "kanazawa-50241",
+    "name": "金澤玉壽司 總本店",
+    "ja": "金澤玉寿司 総本店",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.5593311,
+    "lng": 136.650625,
+    "specialties": [
+      "握壽司",
+      "時令會席"
+    ],
+    "note": "想晚市食壽司可以嚟總本店，盛器用上九谷燒，午市請留意分店分別。",
+    "price": "櫃檯人均參考 ¥7,000–8,000",
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "2": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "3": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "4": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "5": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "6": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": "星期日及日本公眾假期休息。所列 24:00 即當日午夜。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50241.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50241.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000083/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50277",
+    "name": "割烹 Takeshi",
+    "ja": "割烹たけし",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.561017,
+    "lng": 136.6493139,
+    "specialties": [
+      "時令魚介",
+      "能登牛"
+    ],
+    "note": "想同桌試地魚、加賀蔬菜同能登牛，可以先問當季供應。",
+    "price": "晚市約 ¥4,300–15,000",
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "17:30",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "17:30",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "17:30",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "17:30",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "17:30",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "17:30",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "21:15 截單，12/29–1/4 休息。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50277.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50277.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000493/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50278",
+    "name": "壽司割烹 小林",
+    "ja": "寿し割烹 小林",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.5499657,
+    "lng": 136.6556138,
+    "specialties": [
+      "手作壽司",
+      "自家酒「絹」"
+    ],
+    "note": "想慢慢食壽司，可以試配店方自家酒「絹」。",
+    "price": "午市 ¥1,600 起，晚市 ¥3,000 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": "星期三一般休息，可向店方預約查詢。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50278.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50278.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17004699/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50280",
+    "name": "大名茶家",
+    "ja": "加賀料理 大名茶家",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.5779165,
+    "lng": 136.6507936,
+    "specialties": [
+      "加賀會席",
+      "冬季鰤魚涮鍋"
+    ],
+    "note": "想同一餐試日本海魚鮮同加賀蔬菜，可以揀加賀會席，冬天另有鰤魚鍋。",
+    "price": "餐點 ¥2,530 起",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "晚市 21:00 截單，新年及個別日子可能休息。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50280.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50280.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000276/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50477",
+    "name": "壽し若",
+    "ja": "寿し若",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.5759914,
+    "lng": 136.6429642,
+    "specialties": [
+      "喉黑魚握壽司",
+      "本地魚鮮壽司"
+    ],
+    "note": "想比較幾款金澤地魚，午市壽司套餐同地物づくし套餐都值得睇。",
+    "price": "地魚十貫壽司 ¥5,000（金澤美味餐券）",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "16:30",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "16:30",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "16:30",
+          "22:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "16:30",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "16:30",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "16:30",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50477.html"
+      },
+      {
+        "label": "金澤市觀光協會｜壽司專題",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/sushi"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50477.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17011853/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50521",
+    "name": "中田屋・東山茶屋街店",
+    "ja": "きんつば中田屋 東山茶屋街店（甘味処 和味）",
+    "city": "金澤",
+    "category": "甜品",
+    "lat": 36.5724848,
+    "lng": 136.665998,
+    "specialties": [
+      "金鍔紅豆糕"
+    ],
+    "note": "店面喺東茶屋街入口，買金鍔做手信，或者上二樓甘味處坐低。",
+    "price": "日間食客人均參考 ¥1,000–1,999",
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "16:30"
+        ]
+      ]
+    },
+    "hoursNote": "所列為二樓甘味處時間，16:00 截單、不定休，元旦休息。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50521.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17008219/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50521.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17008219/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50848",
+    "name": "能加萬菜 と成屋",
+    "ja": "能加万菜 と成屋",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.5708493,
+    "lng": 136.6560335,
+    "specialties": [
+      "喉黑魚釜飯",
+      "喉黑魚茶漬飯"
+    ],
+    "note": "想集中試喉黑魚，有釜飯同用魚湯沖開嘅茶漬飯兩款選擇。",
+    "price": "喉黑魚釜飯 ¥3,300，茶漬飯 ¥2,200",
+    "hours": {
+      "0": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "1": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "2": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "3": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "4": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "5": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "6": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    },
+    "hoursNote": "14:30 截單。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50848.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50848.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17012769/",
+    "video": null,
+    "priority": 3
+  },
+  {
+    "id": "kanazawa-50850",
+    "name": "市場屋 近江町總本店",
+    "ja": "能加万菜 市場屋 近江町総本店",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.5707797,
+    "lng": 136.6560244,
+    "specialties": [
+      "市場屋海鮮丼",
+      "冬季寒鰤丼"
+    ],
+    "note": "朝早逛市場想食海鮮丼，可以由七點開始，食量細亦有迷你丼。",
+    "price": "人均參考 ¥1,800",
+    "hours": {
+      "0": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "1": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "2": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "3": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "4": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "5": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "6": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    },
+    "hoursNote": "14:30 截單，不定休。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50850.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50850.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17010509/",
+    "video": null,
+    "priority": 3
+  },
+  {
+    "id": "kanazawa-50865",
+    "name": "松魚亭",
+    "ja": "松魚亭",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.5704296,
+    "lng": 136.6696917,
+    "specialties": [
+      "活魚料理",
+      "加賀料理"
+    ],
+    "note": "想食晏兼睇景，可以揀卯辰山半山呢間，留意夜晚最後點菜時間較早。",
+    "price": "午市 ¥2,970 起，晚市 ¥8,800 起",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ],
+      "1": [
+        [
+          "11:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "假日晚上至 21:30，午市 14:00、晚市 20:00 截單。12/28–1/3 休息。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50865.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50865.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000064/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50898",
+    "name": "森八 本店",
+    "ja": "加賀藩御用菓子司 森八",
+    "city": "金澤",
+    "category": "甜品",
+    "lat": 36.5694684,
+    "lng": 136.663901,
+    "specialties": [
+      "長生殿落雁",
+      "和菓子"
+    ],
+    "note": "鍾意和菓子可以試長生殿，再上二樓睇製菓用嘅木模。",
+    "price": "茶寮人均參考 ¥800",
+    "hours": null,
+    "hoursNote": "本店 09:00–18:00，1/1–1/2 休息，茶寮獨立時段請向店方查詢。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50898.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50898.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17006809/",
+    "video": {
+      "label": "森八本店｜和菓子文化探訪",
+      "url": "https://www.youtube.com/watch?v=EfySidr9foY"
+    },
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-50910",
+    "name": "肉匠 Jade 金澤",
+    "ja": "肉匠Jade金澤",
+    "city": "金澤",
+    "category": "牛肉",
+    "lat": 36.5768538,
+    "lng": 136.6513191,
+    "specialties": [
+      "能登牛燒肉",
+      "石川米飯"
+    ],
+    "note": "農協直營嘅能登牛燒肉店，一頭牛分切供應，想試少見部位可以問職員。",
+    "price": "午市 ¥1,100–3,300，晚市套餐 ¥5,500–11,000",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "不定休，出發前可查店方公告。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50910.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_50910.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17010645/",
+    "video": null,
+    "priority": 3
+  },
+  {
+    "id": "kanazawa-52020",
+    "name": "Akame 壽司",
+    "ja": "あかめ寿し",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.576481,
+    "lng": 136.6527671,
+    "specialties": [
+      "握壽司",
+      "時令魚蟹料理"
+    ],
+    "note": "由金澤站步行可達，除咗壽司亦有加賀蔬菜同時令海鮮小菜。",
+    "price": "日間食客人均參考 ¥2,000–2,999",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [],
+      "5": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "連假期間最後一晚提早至 21:00 收。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52020.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17000776/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52020.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000776/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-52024",
+    "name": "豆皿茶屋",
+    "ja": "豆皿茶屋",
+    "city": "金澤",
+    "category": "甜品",
+    "lat": 36.5659458,
+    "lng": 136.6588451,
+    "specialties": [
+      "小碟和菓子",
+      "壽司與茶"
+    ],
+    "note": "用九谷燒同輪島漆器盛載石川點心，想一次試甜同鹹可以嚟呢間。",
+    "price": "日間食客人均參考 ¥1,000–1,999",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ]
+    },
+    "hoursNote": "15:30 截單，年末年始例外。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52024.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17010915/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52024.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17010915/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-52060",
+    "name": "金澤布丁本舖",
+    "ja": "金澤ぷりん本舗",
+    "city": "金澤",
+    "category": "甜品",
+    "lat": 36.5728007,
+    "lng": 136.6671408,
+    "specialties": [
+      "工房手作布丁"
+    ],
+    "note": "東茶屋街店內工房每日製作布丁，可堂食，亦可外帶。",
+    "price": "日間食客人均參考 ¥1,000–1,999",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52060.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17011597/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52060.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17011597/",
+    "video": {
+      "label": "東茶屋街探店｜金澤布丁本舖",
+      "url": "https://www.youtube.com/watch?v=vVZIXIdn9k8&t=499s"
+    },
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-52062",
+    "name": "鏑木食堂 武家屋敷店",
+    "ja": "鏑木食堂 武家屋敷店",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.5638708,
+    "lng": 136.6508513,
+    "specialties": [
+      "庭園食堂午膳"
+    ],
+    "note": "睇完九谷燒可以留低食飯，店內能望到庭園。",
+    "price": "日間食客人均參考 ¥1,000–1,999",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    "hoursNote": "晚間用餐需預約，不定休。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52062.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17000400/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52062.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000400/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-52063",
+    "name": "Cafe Tamon",
+    "ja": "Cafeたもん",
+    "city": "金澤",
+    "category": "甜品",
+    "lat": 36.573008,
+    "lng": 136.6678387,
+    "specialties": [
+      "石川米粉班戟"
+    ],
+    "note": "東山早餐或者下午茶想食班戟，呢間用石川出產嘅米磨粉做餅底。",
+    "price": "日間食客人均參考 ¥1,000–1,999",
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": "16:30 截單。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52063.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17010330/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52063.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17010330/",
+    "video": {
+      "label": "東茶屋街探店｜Cafe Tamon",
+      "url": "https://www.youtube.com/watch?v=vVZIXIdn9k8&t=403s"
+    },
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-52089",
+    "name": "菊川・Cross Gate 金澤店",
+    "ja": "うなぎ四代目 菊川 クロスゲート金沢店",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.5801104,
+    "lng": 136.6482661,
+    "specialties": [
+      "一本鰻"
+    ],
+    "note": "想睇師傅原條燒鰻魚，可以揀呢間鰻魚批發商開嘅店。",
+    "price": "日間食客人均參考 ¥5,000–5,999",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "午市 14:00、晚市 21:00 截單。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52089.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17012280/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52089.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17012280/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-52101",
+    "name": "和栗 白露",
+    "ja": "和栗 白露",
+    "city": "金澤",
+    "category": "甜品",
+    "lat": 36.5719667,
+    "lng": 136.6680537,
+    "specialties": [
+      "能登栗蒙布朗"
+    ],
+    "note": "想試能登栗本身嘅香味，可以揀用栗蓉即成嘅蒙布朗。",
+    "price": "日間食客人均參考 ¥3,000–3,999",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": "16:30 截單，不設預約、不定休。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52101.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17012490/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52101.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17012490/",
+    "video": null,
+    "priority": 3
+  },
+  {
+    "id": "kanazawa-52111",
+    "name": "Noto Meguri",
+    "ja": "のとめぐり",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.5798487,
+    "lng": 136.6482939,
+    "specialties": [
+      "能登時令魚握壽司"
+    ],
+    "note": "想喺比較輕鬆嘅環境食師傅手握壽司，可以按當季魚獲揀款。",
+    "price": "日間食客人均參考 ¥3,000–3,999",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "21:00 截單，不定休。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52111.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17012712/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52111.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17012712/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-52271",
+    "name": "京澤燒肉",
+    "ja": "銘酒・焼肉 京澤",
+    "city": "金澤",
+    "category": "牛肉",
+    "lat": 36.5604082,
+    "lng": 136.6511197,
+    "specialties": [
+      "能登牛燒肉"
+    ],
+    "note": "想同朋友喺獨立房慢慢燒肉，可以試能登牛配石川蔬菜。",
+    "price": "人均約 ¥8,000，前菜費 ¥600",
+    "hours": null,
+    "hoursNote": "平日 17:00–24:00。日曜及假日列為至 22:00，店方建議先查詢，不定休。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52271.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52271.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17000575/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-52297",
+    "name": "Coil",
+    "ja": "Coil",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.5722544,
+    "lng": 136.6567237,
+    "specialties": [
+      "自選細卷壽司",
+      "手打抹茶"
+    ],
+    "note": "適合想落手做嘅人：自己揀料卷壽司，再揀茶碗打抹茶。",
+    "price": "套餐參考 ¥2,900–5,500",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ]
+    },
+    "hoursNote": "20:30 最後入座，21:00 截單，不定休。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52297.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52297.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17011442/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-52315",
+    "name": "海鮮丼家 Hirai・兼六園店",
+    "ja": "近江町海鮮丼家ひら井 兼六園店",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.564953,
+    "lng": 136.6632311,
+    "specialties": [
+      "近江町鮮魚海鮮丼"
+    ],
+    "note": "遊兼六園後，可以喺石川縣觀光物產館食到用近江町市場魚貨做嘅海鮮丼。",
+    "price": "海鮮丼 ¥2,100，近江町海鮮丼 ¥3,000",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "2": [],
+      "3": [],
+      "4": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52315.html"
+      },
+      {
+        "label": "海鮮丼家ひら井官方餐牌",
+        "url": "https://www.kaisen-hirai.com/don.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52315.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17014439/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-52351",
+    "name": "椛 Momiji",
+    "ja": "じものまぶしと旬食彩 椛－Momiji－",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.5603634,
+    "lng": 136.6502189,
+    "specialties": [
+      "能登牛三吃飯",
+      "喉黑魚三吃飯"
+    ],
+    "note": "想一餐試齊牛同魚，可以揀能登牛配喉黑魚嘅三吃飯，最後加高湯。",
+    "price": "午市約 ¥4,000，晚市約 ¥6,000",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "14:30"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:30",
+          "21:30"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:30",
+          "21:30"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:30",
+          "21:30"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:30",
+          "21:30"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:30",
+          "21:30"
+        ]
+      ]
+    },
+    "hoursNote": "星期一假期改星期二休。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52351.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52351.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17014894/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-52415",
+    "name": "金澤味噌湯俱樂部",
+    "ja": "金沢おみそしる倶楽部",
+    "city": "金澤",
+    "category": "日本料理",
+    "lat": 36.5740425,
+    "lng": 136.6677845,
+    "specialties": [
+      "季節味噌湯定食",
+      "烤魚"
+    ],
+    "note": "東山町家入面供應早餐，配菜有白飯、烤魚同飯糰，主角係用當季食材煮嘅味噌湯。",
+    "price": "人均約 ¥1,500–2,500",
+    "hours": null,
+    "hoursNote": "07:30–15:00，逢星期二及每月第一、第三個星期三休息。",
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52415.html"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52415.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17015183/",
+    "video": null,
+    "priority": 2
+  },
+  {
+    "id": "kanazawa-52512",
+    "name": "Yutaka 水產",
+    "ja": "近江町市場 海鮮丼 ゆたか水産",
+    "city": "金澤",
+    "category": "海鮮",
+    "lat": 36.5709335,
+    "lng": 136.6564431,
+    "specialties": [
+      "ゆたか最強丼"
+    ],
+    "note": "想試幾款海味可以睇招牌丼，配喉黑魚、蟹、海膽同三文魚籽。",
+    "price": "日間食客人均參考 ¥3,000–3,999",
+    "hours": {
+      "0": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "1": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "2": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "3": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "4": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "5": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "6": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "sources": [
+      {
+        "label": "金澤市觀光協會｜店舖資料及地圖",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52512.html"
+      },
+      {
+        "label": "食べログ｜食客消費紀錄",
+        "url": "https://tabelog.com/ishikawa/A1701/A170101/17012730/"
+      }
+    ],
+    "photoPage": "https://www.kanazawa-kankoukyoukai.or.jp/gourmet/detail_52512.html",
+    "reviewUrl": "https://tabelog.com/ishikawa/A1701/A170101/17012730/",
+    "video": null,
+    "priority": 3
+  },
+  {
+    "id": "toyama-90048",
+    "name": "壽司玉・富山站店",
+    "ja": "廻る富山湾　すし玉富山駅店",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.70108,
+    "lng": 137.214161,
+    "address": "〒930-0001　富山県富山市明輪町1-220 きときと市場とやマルシェ内",
+    "specialties": [
+      "車站限定七貫握壽司"
+    ],
+    "note": "趕車前想試不同魚種，可以點車站限定七貫，魚款按當季供應。",
+    "price": "午餐約 ¥1,200 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": "跟隨商場休館日。",
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90048"
+      }
+    ],
+    "video": {
+      "label": "YouTube 實訪",
+      "url": "https://www.youtube.com/watch?v=EnsI4QahPT4&t=256s"
+    },
+    "priority": 3,
+    "photoPage": "https://www.info-toyama.com/attractions/90048",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16007295/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-103200",
+    "name": "竹林堂本舖",
+    "ja": "竹林堂本舗",
+    "city": "富山",
+    "category": "甜品",
+    "lat": 36.6893798,
+    "lng": 137.2172501,
+    "address": "〒930-0044　富山県富山市中央通り１丁目５－２（中央通りアーケード内）",
+    "specialties": [
+      "甘酒饅頭",
+      "米麴費南雪"
+    ],
+    "note": "甘酒饅頭用富山米同米麴發酵，外皮包住細滑紅豆餡。",
+    "price": "甘酒饅頭每個 ¥210",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "2": [],
+      "3": [],
+      "4": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    "hoursNote": "星期二、三逢日本公眾假期可開門；元旦休息，另有臨時休業。",
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/103200"
+      },
+      {
+        "label": "店方門市價格",
+        "url": "https://chikurindohonpo.com/amazake-manju/"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/103200",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16000628/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-90051",
+    "name": "廻轉富山鮨・站前本館",
+    "ja": "廻転とやま鮨 富山駅前店 本館",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.699696,
+    "lng": 137.214049,
+    "address": "〒930-0003　富山県富山市桜町1-4-9　1F",
+    "specialties": [
+      "富山灣三種握壽司",
+      "昆布薑"
+    ],
+    "note": "三貫組合適合逐款比較本地魚，壽司之間可以試店內特製昆布薑。",
+    "price": "午餐約 ¥1,000–2,000",
+    "hours": null,
+    "hoursNote": "通常 11:30–21:00，不定休，1 月 1、2 日休息。",
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90051"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/90051",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16007185/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-102686",
+    "name": "海富山",
+    "ja": "とやま鮨　海富山",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.7014024,
+    "lng": 137.212089,
+    "address": "〒930-0001　富山県富山市明輪町1-231（マルート4階）",
+    "specialties": [
+      "富山灣壽司",
+      "富山地酒"
+    ],
+    "note": "在 MAROOT 四樓食一餐當季握壽司，午市同晚市之間有休息。",
+    "price": "午餐約 ¥3,000",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/102686"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/102686",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16010159/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-102777",
+    "name": "漁師壽司 由",
+    "ja": "漁師寿司　由",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.7005303,
+    "lng": 137.2139551,
+    "address": "〒930-0003　富山県富山市桜町1-1-61　マリエとやま　1F",
+    "specialties": [
+      "富山灣握壽司",
+      "季節白蝦"
+    ],
+    "note": "位於美食廣場，想試師傅即握壽司又想同旅伴分開點餐可以揀呢間。",
+    "price": "平均約 ¥2,500",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": "最後點餐 20:30。",
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/102777"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/102777",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16010489/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-90001",
+    "name": "炙庵 富山鮨",
+    "ja": "炙庵 とやま鮨",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.699553,
+    "lng": 137.2143433,
+    "address": "〒930-0003　富山県富山市桜町1-3ダイワロイネットホテル富山駅前内1F",
+    "specialties": [
+      "刺身三點盛",
+      "白蝦天婦羅"
+    ],
+    "note": "想同時食壽司同熱菜，可以喺刺身拼盤旁邊加一客炸白蝦。",
+    "price": "午餐約 ¥1,000 起",
+    "hours": null,
+    "hoursNote": "通常 11:30–14:30、17:00–22:00，不定休。",
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90001"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/90001",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16009041/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-90052",
+    "name": "壽司 琉之輔",
+    "ja": "すし　琉之輔",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.6992016,
+    "lng": 137.2147244,
+    "address": "〒930-0003　富山県富山市桜町1-3-11 　AIビル2F",
+    "specialties": [
+      "散壽司",
+      "每日握壽司午餐"
+    ],
+    "note": "散壽司配用三溫糖調味嘅壽司飯；想食午市，留意星期六只做晚市。",
+    "price": "平日散壽司約 ¥1,000",
+    "hours": {
+      "0": [],
+      "1": [],
+      "2": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:30",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:30",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:30",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:30",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "17:30",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "日本公眾假期休息；星期六只做晚市。",
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90052"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/90052",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16007916/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-90053",
+    "name": "四六八ちゃ・富山站前店",
+    "ja": "四六八ちゃ富山駅前店",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.698915,
+    "lng": 137.212842,
+    "address": "〒930-0003　富山県富山市桜町2-1-10 陽光堂ビルB1F",
+    "specialties": [
+      "富山灣魚鮨"
+    ],
+    "note": "站前有吧枱亦有座敷，一個人食或者同家人一齊食壽司都方便。",
+    "price": "午餐約 ¥2,500",
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": "午市最後點餐 13:30，晚市 22:30。",
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90053"
+      }
+    ],
+    "video": null,
+    "priority": 1,
+    "photoPage": "https://www.info-toyama.com/attractions/90053",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16007099/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-90014",
+    "name": "美喜鮨本店",
+    "ja": "美喜鮨本店",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.698587,
+    "lng": 137.213556,
+    "address": "〒930-0003　富山県富山市桜町1-7-5",
+    "specialties": [
+      "墨汁魷魚幼卷",
+      "江戶前握壽司"
+    ],
+    "note": "店家以兩款米調配壽司飯，除咗時令魚，可以試自家製魷魚黑作細卷。",
+    "price": "午餐約 ¥3,000 起",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ],
+      "1": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ],
+      "2": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ]
+    },
+    "hoursNote": "觀光協會列明富山灣鮨指定套餐暫停供應。",
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90014"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/90014",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16002285/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-90017",
+    "name": "夢八",
+    "ja": "夢八",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.6979367,
+    "lng": 137.210591,
+    "address": "〒930-0002　富山県富山市新富町2-5-18",
+    "specialties": [
+      "小份握壽司",
+      "海鮮丼"
+    ],
+    "note": "握壽司飯糰較小，適合想試幾款魚；中午想去要先預約。",
+    "price": "晚餐約 ¥5,000 起",
+    "hours": null,
+    "hoursNote": "一般晚市 17:00–22:00，不定休；午市只接受預約。",
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90017"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/90017",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16000635/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-90008",
+    "name": "寫樂",
+    "ja": "写楽",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.6908581,
+    "lng": 137.2117573,
+    "address": "〒930-0084　富山県富山市大手町5-13",
+    "specialties": [
+      "炸白蝦",
+      "烤海螺"
+    ],
+    "note": "除咗握壽司，仲有炸白蝦同烤海螺，可以分住食。",
+    "price": "晚餐約 ¥4,000",
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "2": [
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "3": [
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "4": [
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "5": [
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "6": [
+        [
+          "17:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": "日本公眾假期休息。",
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90008"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/90008",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16000539/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-90016",
+    "name": "美乃鮨",
+    "ja": "美乃鮨",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.6918926,
+    "lng": 137.208726,
+    "address": "〒930-0085　富山県富山市丸の内2-3-4",
+    "specialties": [
+      "江戶前穴子",
+      "煮蛤蜊"
+    ],
+    "note": "想試江戶前做法可以留意煮蛤蜊同穴子，配富山越光米壽司飯。",
+    "price": "午餐約 ¥2,750 起",
+    "hours": {
+      "0": [],
+      "1": [],
+      "2": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:30",
+          "21:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:30",
+          "21:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:30",
+          "21:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:30",
+          "21:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:30",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90016"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/90016",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16008595/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-90011",
+    "name": "壽司居酒屋 Kozaru",
+    "ja": "寿司居酒屋 こざる",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.6903637,
+    "lng": 137.2168862,
+    "address": "〒930-0047　富山県富山市常盤町1－46　フロンティアビル1階",
+    "specialties": [
+      "燒穴子",
+      "日式高湯玉子燒"
+    ],
+    "note": "除咗當地魚握壽司，仲可以點燒穴子同玉子燒一齊分享。",
+    "price": "晚餐約 ¥5,000",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:30",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90011"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/90011",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16006488/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-102675",
+    "name": "銀兆・總曲輪店",
+    "ja": "銀兆ikizushi富山総曲輪店",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.6900551,
+    "lng": 137.2132138,
+    "address": "〒930-0083　富山県富山市総曲輪３丁目２番６号池田ビル１F",
+    "specialties": [
+      "氷見漁港鮮魚",
+      "富山灣壽司"
+    ],
+    "note": "喺總曲輪行街可以入嚟食氷見漁港直送嘅時令魚。",
+    "price": "午餐約 ¥2,000",
+    "hours": null,
+    "hoursNote": "平日通常 11:30–14:30、17:00–22:00，星期日晚 21:00 收；星期三與每月第二個星期四休息，另有季節休假。",
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/102675"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/102675",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16010140/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-90013",
+    "name": "江戶前 壽司正",
+    "ja": "江戸前 寿司正",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.6883949,
+    "lng": 137.2114379,
+    "address": "〒930-0061　富山県富山市一番町4-29",
+    "specialties": [
+      "蝦味噌軍艦",
+      "本地魚握壽司"
+    ],
+    "note": "千石町商店街嘅壽司店，店家自創嘅蝦味噌軍艦可以逐件試。",
+    "price": "午餐約 ¥900 起",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": "晚市最後點餐 22:00。",
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90013"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.info-toyama.com/attractions/90013",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16001363/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-90009",
+    "name": "城壽司",
+    "ja": "城寿司",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.6862258,
+    "lng": 137.2169225,
+    "address": "〒930-0056　富山県富山市南田町1-2-15",
+    "specialties": [
+      "富山灣握壽司",
+      "冬季滿腹鍋"
+    ],
+    "note": "寒天入店可以問有冇蛤蜊、菇同魚滑一齊煮嘅滿腹鍋。",
+    "price": "午餐約 ¥1,500 起",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [],
+      "5": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "13:30"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90009"
+      }
+    ],
+    "video": null,
+    "priority": 1,
+    "photoPage": "https://www.info-toyama.com/attractions/90009",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16002223/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-90007",
+    "name": "蛇之目壽司",
+    "ja": "蛇の目寿し",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.7148384,
+    "lng": 137.2227069,
+    "address": "〒930-0819　富山県富山市奥田本町2-10",
+    "specialties": [
+      "地魚握壽司",
+      "茶碗蒸"
+    ],
+    "note": "坐吧枱睇得到壽司價錢；茶碗蒸落單後先整。",
+    "price": "午餐約 ¥1,100 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [],
+      "5": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "sources": [
+      {
+        "label": "富山縣觀光協會・分店資料及地圖",
+        "url": "https://www.info-toyama.com/attractions/90007"
+      }
+    ],
+    "video": null,
+    "priority": 1,
+    "photoPage": "https://www.info-toyama.com/attractions/90007",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16002188/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-cherio",
+    "name": "喫茶 Cheerio",
+    "ja": "喫茶チェリオ",
+    "city": "富山",
+    "category": "甜品",
+    "lat": 36.6892792,
+    "lng": 137.2142311,
+    "address": "富山市総曲輪3-6-15-18-1",
+    "specialties": [
+      "白玉忌廉餡蜜",
+      "總曲輪炒意粉"
+    ],
+    "note": "坐低想食甜品就揀白玉餡蜜；想食鹹嘅，可以試國產牛肉炒意粉。",
+    "price": "總曲輪牛肉炒意粉（外賣）¥1,150",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/cherio/"
+      },
+      {
+        "label": "店方外賣餐牌",
+        "url": "https://cafecheerio.take-eats.jp/"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/cherio/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16001209/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-taiki-nishicho-honten",
+    "name": "西町大喜・西町本店",
+    "ja": "西町大喜 西町本店",
+    "city": "富山",
+    "category": "拉麵",
+    "lat": 36.6882819,
+    "lng": 137.2145568,
+    "address": "富山市太田口通り1-1-7",
+    "specialties": [
+      "富山黑拉麵"
+    ],
+    "note": "濃醬油湯底、鹹筍同黑胡椒味道重，本店傳統食法係配白飯。",
+    "price": "普通中華蕎麥 ¥950",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ]
+    },
+    "hoursNote": "星期三如逢日本公眾假期會營業。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/taiki-nishicho-honten/"
+      }
+    ],
+    "video": {
+      "label": "YouTube 實訪",
+      "url": "https://www.youtube.com/watch?v=0maIpnX3v48"
+    },
+    "priority": 3,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/taiki-nishicho-honten/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16000030/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-wakaba",
+    "name": "甘味處 Wakaba",
+    "ja": "甘味処わかば 富山店",
+    "city": "富山",
+    "category": "甜品",
+    "lat": 36.6884144,
+    "lng": 137.2312758,
+    "address": "富山市清水元町2-9",
+    "specialties": [
+      "紅豆鯛魚燒",
+      "夏季金時刨冰"
+    ],
+    "note": "鯛魚燒連尾部都有紅豆餡；夏天可以改叫用同款餡做嘅金時刨冰。",
+    "price": "季節金時刨冰約 ¥700",
+    "hours": null,
+    "hoursNote": "通常 09:30–18:00；星期四及部分星期三休息。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/wakaba/"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/wakaba/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16001080/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-itosho-honten",
+    "name": "糸庄本店",
+    "ja": "糸庄 本店",
+    "city": "富山",
+    "category": "日本料理",
+    "lat": 36.6780599,
+    "lng": 137.2112721,
+    "address": "富山市太郎丸本町1-7-6",
+    "specialties": [
+      "豬雜味噌煮烏冬"
+    ],
+    "note": "豬雜同氷見烏冬用土鍋煮，味噌湯有蒜香。",
+    "price": "月見豬雜烏冬（加蛋）¥1,300",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:30"
+        ],
+        [
+          "17:00",
+          "22:30"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "11:00",
+          "15:30"
+        ],
+        [
+          "17:00",
+          "22:30"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "15:30"
+        ],
+        [
+          "17:00",
+          "22:30"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:30"
+        ],
+        [
+          "17:00",
+          "22:30"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ]
+    },
+    "hoursNote": "星期六、日及日本公眾假期一般下午連續營業。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/itosho-honten/"
+      },
+      {
+        "label": "糸庄官方餐牌",
+        "url": "https://www.itoshou.com/menu/"
+      }
+    ],
+    "video": {
+      "label": "YouTube 實訪",
+      "url": "https://www.youtube.com/watch?v=VlvB5EhRJeo"
+    },
+    "priority": 3,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/itosho-honten/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16000661/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-gomangoku",
+    "name": "五萬石本店",
+    "ja": "五万石本店",
+    "city": "富山",
+    "category": "日本料理",
+    "lat": 36.6983831,
+    "lng": 137.2144512,
+    "address": "富山市桜町1-6-4",
+    "specialties": [
+      "富山時令和食套餐"
+    ],
+    "note": "近富山站嘅日本料理店，午、晚市都要先訂位。",
+    "price": "午餐 ¥4,500 起",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "完全預約制；星期一逢假期改翌日休，年末年初休息。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/gomangoku/"
+      }
+    ],
+    "video": null,
+    "priority": 1,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/gomangoku/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16000250/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-menya-iroha-cic-store",
+    "name": "麵家 Iroha・CiC 店",
+    "ja": "麺家いろは CiC店",
+    "city": "富山",
+    "category": "拉麵",
+    "lat": 36.6996401,
+    "lng": 137.2127084,
+    "address": "富山市新富町1-2-3 CiCビル地下1F",
+    "specialties": [
+      "黑醬油味玉拉麵",
+      "白蝦鹽味拉麵"
+    ],
+    "note": "喺富山站南口經地下通道就到；同枱可以分別試黑醬油同白蝦湯底。",
+    "price": "黑醬油味玉拉麵 ¥1,120",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "最後點餐 21:30。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/menya-iroha-cic-store/"
+      }
+    ],
+    "video": null,
+    "priority": 3,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/menya-iroha-cic-store/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16000615/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-ramen-isshin",
+    "name": "拉麵一心・富山站前本店",
+    "ja": "ラーメン一心 富山駅前本店",
+    "city": "富山",
+    "category": "拉麵",
+    "lat": 36.6996946,
+    "lng": 137.2161758,
+    "address": "富山市桜町1-1-36 富山地鉄ビル1F",
+    "specialties": [
+      "一心黑拉麵配溏心蛋"
+    ],
+    "note": "湯底以雞骨配熟成深色醬油，配自家製中細麵同兩種叉燒。",
+    "price": "黑拉麵配溏心蛋 ¥1,150",
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "最後點餐 21:30。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/ramen-isshin/"
+      }
+    ],
+    "video": {
+      "label": "YouTube 實訪",
+      "url": "https://www.youtube.com/watch?v=cFOobBNW4o0"
+    },
+    "priority": 3,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/ramen-isshin/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16000059/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-ishitani-mochiya-honten",
+    "name": "石谷餅屋本店",
+    "ja": "石谷もちや 富山中央通り本店",
+    "city": "富山",
+    "category": "小食",
+    "lat": 36.6892755,
+    "lng": 137.2171431,
+    "address": "富山市中央通り1-5-33",
+    "specialties": [
+      "黑糖蜜糰子"
+    ],
+    "note": "買一串外帶，波照間島黑糖煮成嘅糖蜜，味道同常見醬油糰子唔同。",
+    "price": "糰子每串 ¥160 起",
+    "hours": {
+      "0": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "1": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "2": [],
+      "3": [],
+      "4": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "5": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ],
+      "6": [
+        [
+          "09:30",
+          "17:30"
+        ]
+      ]
+    },
+    "hoursNote": "售罄可提早收舖；年末年初及節日另有安排。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/ishitani-mochiya-honten/"
+      }
+    ],
+    "video": {
+      "label": "YouTube 實訪",
+      "url": "https://www.youtube.com/watch?v=gZg7gW6so74"
+    },
+    "priority": 3,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/ishitani-mochiya-honten/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16003881/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-yakuto-ikedaya-yasubei-shoten",
+    "name": "健康膳 藥都",
+    "ja": "健康膳　薬都",
+    "city": "富山",
+    "category": "日本料理",
+    "lat": 36.68852,
+    "lng": 137.21766,
+    "address": "富山市堤町通り1-3-5　越中反魂丹本舗　池田屋安兵衛商店2F",
+    "specialties": [
+      "時令藥膳套餐",
+      "野草茶"
+    ],
+    "note": "走上池田屋安兵衛商店二樓，可以喺舊製藥場所試時令蔬菜同野草茶。",
+    "price": "基本藥膳套餐 ¥3,300",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "14:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:30",
+          "14:00"
+        ]
+      ],
+      "2": [],
+      "3": [],
+      "4": [
+        [
+          "11:30",
+          "14:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "14:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "14:00"
+        ]
+      ]
+    },
+    "hoursNote": "最後點餐 13:30；年末年初休息。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/yakuto-ikedaya-yasubei-shoten/"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/yakuto-ikedaya-yasubei-shoten/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16000413/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-tankado",
+    "name": "丹霞堂・富山站前店",
+    "ja": "丹霞堂 富山駅前店",
+    "city": "富山",
+    "category": "日本料理",
+    "lat": 36.6985135,
+    "lng": 137.2129653,
+    "address": "富山県富山市桜町2-2-11",
+    "specialties": [
+      "蔬菜餐盤",
+      "甜品"
+    ],
+    "note": "行到車站附近想食多啲蔬菜，可以揀田園風味嘅餐盤，留肚再食甜品。",
+    "price": "用餐約 ¥1,000 起",
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    "hoursNote": "最後點餐 16:30。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/tankado/"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/tankado/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16008543/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-matsukawa-chaya",
+    "name": "松川茶屋",
+    "ja": "松川茶屋",
+    "city": "富山",
+    "category": "甜品",
+    "lat": 36.6944103,
+    "lng": 137.2124806,
+    "address": "富山市本丸1-34",
+    "specialties": [
+      "富山城抹茶芭菲"
+    ],
+    "note": "松川邊嘅茶屋，用城形最中餅裝飾抹茶芭菲，適合賞櫻時順路去。",
+    "price": "醬油糰子 ¥500",
+    "hours": null,
+    "hoursNote": "通常 10:00–17:00；約 12 月上旬至 3 月上旬冬休，星期一及假期翌日另有休息安排。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/matsukawa-chaya/"
+      },
+      {
+        "label": "松川茶屋 2026 年餐牌",
+        "url": "https://matsukawa-cruise.jp/matsukawa-riverside-cafe/"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/matsukawa-chaya/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16003838/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-ddepartment-dining-toyama",
+    "name": "D&DEPARTMENT 富山",
+    "ja": "D&DEPARTMENT DINING TOYAMA",
+    "city": "富山",
+    "category": "其他",
+    "lat": 36.695045,
+    "lng": 137.2125795,
+    "address": "富山市新総曲輪4-18（富山県民会館 1F）",
+    "specialties": [
+      "本地食材午餐",
+      "咖啡甜品"
+    ],
+    "note": "富山縣民會館一樓，喺松川旁坐低，可以揀本地食材午餐或輕食。",
+    "price": "一餐參考 ¥1,000–1,999",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ]
+    },
+    "hoursNote": "周末及日本公眾假期一般延長至 19:00，另跟隨會館休假。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/ddepartment-dining-toyama/"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/ddepartment-dining-toyama/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16007316/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-daikokuya",
+    "name": "大黑屋・Apia 店",
+    "ja": "大黒や アピア店",
+    "city": "富山",
+    "category": "日本料理",
+    "lat": 36.6967556,
+    "lng": 137.230099,
+    "address": "富山市稲荷元町2-11-1 アピアショッピングセンター内",
+    "specialties": [
+      "鴨肉蕎麥冷麵",
+      "大蝦天婦羅蕎麥麵"
+    ],
+    "note": "喺稻荷町站附近嘅 Apia 商場，想食蕎麥麵可以揀鴨肉或者大蝦天婦羅。",
+    "price": "大蝦天婦羅蕎麥麵 ¥1,650",
+    "hours": {
+      "0": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ]
+    },
+    "hoursNote": "最後點餐 19:00；休息日跟隨商場。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/daikokuya/"
+      },
+      {
+        "label": "店方分店餐牌",
+        "url": "https://toyama-daikokuya-apaten.owst.jp/foods"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/daikokuya/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16002367/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-toyama-hakobune",
+    "name": "富山方舟・富山站店",
+    "ja": "とやま方舟 富山駅店",
+    "city": "富山",
+    "category": "日本料理",
+    "lat": 36.7010288,
+    "lng": 137.2142042,
+    "address": "富山市明輪町1-220とやマルシェ内",
+    "specialties": [
+      "富山鄉土小菜",
+      "富山地酒"
+    ],
+    "note": "喺站內用富山酒器試地酒，再按當季供應叫小菜。",
+    "price": "用餐參考 ¥2,000–4,000",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "16:00",
+          "21:30"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "16:00",
+          "21:30"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "16:00",
+          "21:30"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "16:00",
+          "21:30"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "16:00",
+          "21:30"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ]
+    },
+    "hoursNote": "周末及日本公眾假期下午連續營業；休息日跟隨商場。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/toyama-hakobune/"
+      },
+      {
+        "label": "車站商場・分店時間",
+        "url": "https://toyama-stationcity.jp/shop/detail.php?id=80"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/toyama-hakobune/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16007257/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-olive",
+    "name": "洋食 Olive",
+    "ja": "コーヒー&食事 おりーぶ",
+    "city": "富山",
+    "category": "洋食",
+    "lat": 36.6968896,
+    "lng": 137.2120543,
+    "address": "富山市新総曲輪2-21 富山県農協会館B1F",
+    "specialties": [
+      "厚切炸火腿定食",
+      "吉列咖喱飯"
+    ],
+    "note": "縣農協會館地庫嘅平日食堂，厚切炸火腿配富山越光米，啱想食飽嘅午餐。",
+    "price": "每日午餐參考 ¥980",
+    "hours": {
+      "0": [],
+      "1": [
+        [
+          "10:30",
+          "15:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:30",
+          "15:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:30",
+          "15:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:30",
+          "15:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:30",
+          "15:00"
+        ]
+      ],
+      "6": []
+    },
+    "hoursNote": "日本公眾假期休息；最後點餐 14:00。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/olive/"
+      },
+      {
+        "label": "食客實訪・午餐價格變動",
+        "url": "https://juntoyama.blog.jp/archives/27308618.html"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/olive/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16002758/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-restaurant-seifu",
+    "name": "清風餐廳",
+    "ja": "レストラン清風",
+    "city": "富山",
+    "category": "洋食",
+    "lat": 36.6953873,
+    "lng": 137.2123999,
+    "address": "富山市新総曲輪4-18 富山県民会館8F",
+    "specialties": [
+      "蛋包飯",
+      "每周清風午餐"
+    ],
+    "note": "縣民會館八樓，蛋包飯配濃厚肉汁；近窗座位望到富山城。",
+    "price": "蛋包飯 ¥1,300",
+    "hours": null,
+    "hoursNote": "一般午餐 11:30–14:00，最後點餐 13:30；不定休，其餘時段要預約。",
+    "sources": [
+      {
+        "label": "富山市觀光協會・分店資料及地圖",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/restaurant-seifu/"
+      },
+      {
+        "label": "店方 2026 年 10 月價格表",
+        "url": "https://denkibuil.com/info/9115/"
+      }
+    ],
+    "video": null,
+    "priority": 2,
+    "photoPage": "https://www.toyamashi-kankoukyoukai.jp/gourmet/restaurant-seifu/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16007311/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-gyuya",
+    "name": "氷見牛屋・富山店",
+    "ja": "氷見 牛屋 富山店",
+    "city": "富山",
+    "category": "牛肉",
+    "lat": 36.7014909,
+    "lng": 137.2144237,
+    "address": "富山市明輪町1-220 とやマルシェのれん横丁",
+    "specialties": [
+      "氷見牛燒肉",
+      "炙燒牛肉握壽司"
+    ],
+    "note": "富山站內想食肉，可以坐低自己燒氷見牛，或者點炙燒牛肉握壽司。",
+    "price": "氷見三昧御膳 ¥3,190",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:30"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:30"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:30"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:30"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:30"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:30"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "22:30"
+        ]
+      ]
+    },
+    "hoursNote": "午市最後點餐 14:30，晚市 22:00。",
+    "sources": [
+      {
+        "label": "店舖官方資料",
+        "url": "https://gyu-ya.com/shop/himi-gyuya-toyama-shop/"
+      },
+      {
+        "label": "店方餐牌",
+        "url": "https://r.gnavi.co.jp/1stc820b0000/menu1/"
+      }
+    ],
+    "video": null,
+    "priority": 3,
+    "photoPage": "https://gyu-ya.com/shop/himi-gyuya-toyama-shop/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16009514/dtlrvwlst/"
+  },
+  {
+    "id": "toyama-shiroebi",
+    "name": "白蝦亭・富山站本店",
+    "ja": "元祖白えび天丼 白えび亭 富山駅本店",
+    "city": "富山",
+    "category": "海鮮",
+    "lat": 36.7010207,
+    "lng": 137.2140737,
+    "address": "富山市明輪町1-220 きときと市場とやマルシェ",
+    "specialties": [
+      "白蝦刺身丼",
+      "白蝦天丼"
+    ],
+    "note": "想食到富山灣白蝦本身嘅甜味就揀刺身丼；想食脆口可以揀天丼。",
+    "price": "餐點約 ¥1,600 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": "最後點餐 20:00，元旦休息；店方不設留位。",
+    "sources": [
+      {
+        "label": "店舖官方資料",
+        "url": "https://shiroebiya.co.jp/tei/"
+      },
+      {
+        "label": "富山縣觀光協會・用餐資料",
+        "url": "https://www.info-toyama.com/stories/kaisendon"
+      },
+      {
+        "label": "分店地圖座標",
+        "url": "https://jp.near-place.com/shiroebi-tei-jrfushanyi-1jie-kitokitoshichangtoyamarushenei-1-220-meirincho-toyama"
+      }
+    ],
+    "video": {
+      "label": "YouTube 實訪",
+      "url": "https://www.youtube.com/watch?v=REaBwZ310qI"
+    },
+    "priority": 3,
+    "photoPage": "https://shiroebiya.co.jp/tei/",
+    "reviewUrl": "https://tabelog.com/toyama/A1601/A160101/16000038/dtlrvwlst/"
+  },
+  {
+    "id": "takayama-3009",
+    "name": "坂口屋",
+    "ja": "御食事処坂口屋",
+    "city": "高山",
+    "category": "牛肉",
+    "lat": 36.1419772,
+    "lng": 137.2594137,
+    "specialties": [
+      "飛驒牛握壽司",
+      "飛驒牛扒"
+    ],
+    "note": "想少量試飛驒牛，可以先點握壽司；想坐低食一餐，店內亦有配自家味噌醬嘅牛扒。",
+    "price": "飛驒牛扒 100 g ¥3,900 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ]
+    },
+    "hoursNote": "最後點餐 14:30，偶有臨時休息。",
+    "priority": 3,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3009.html"
+      },
+      {
+        "label": "店方餐牌",
+        "url": "https://hidatakayama-sakaguchiya.com/menu/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3009.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000088/dtlrvwlst/",
+    "video": {
+      "label": "日本旅行譚 · 飛驒牛握壽司",
+      "url": "https://www.youtube.com/watch?v=7Jc5ZbKGZZc&t=574s"
+    }
+  },
+  {
+    "id": "takayama-3014",
+    "name": "手打蕎麥麵 惠比壽",
+    "ja": "手打ちそば恵比寿",
+    "city": "高山",
+    "category": "日本料理",
+    "lat": 36.143291,
+    "lng": 137.259598,
+    "specialties": [
+      "手打蕎麥麵",
+      "素食蕎麥麵"
+    ],
+    "note": "上二之町嘅老麵店，用飛驒嘅水搓麵；同行有人食素，可以問店員素食款。",
+    "price": "午餐 ¥1,000 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3014.html"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3014.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000103/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3017",
+    "name": "豆天狗 本店",
+    "ja": "豆天狗本店",
+    "city": "高山",
+    "category": "拉麵",
+    "lat": 36.1439557,
+    "lng": 137.2606293,
+    "specialties": [
+      "醬油中華蕎麥麵"
+    ],
+    "note": "想試高山式幼曲麵，可以點醬油中華麵。湯底結合雞、豬、魚同蔬菜。",
+    "price": "旅遊協會參考 ¥1,000 以內",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "16:00"
+        ]
+      ]
+    },
+    "hoursNote": "偶有臨時休息。",
+    "priority": 3,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3017.html"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3017.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21019221/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3019",
+    "name": "茶房 布久庵",
+    "ja": "茶房 布久庵",
+    "city": "高山",
+    "category": "甜品",
+    "lat": 36.1444444,
+    "lng": 137.2597222,
+    "specialties": [
+      "手作蕨餅",
+      "葛切",
+      "黃豆粉芭菲"
+    ],
+    "note": "喺舊布莊入面望住庭院歇腳，可以點布久套餐，一次試蕨餅、葛切同抹茶。",
+    "price": "外賣蕨餅 ¥1,580，須前一日預訂",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "16:30"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": "周一最後點餐 16:00，其餘營業日 16:30。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3019.html"
+      },
+      {
+        "label": "店方餐牌及營業時間",
+        "url": "https://www.fukyuan.com/cafe/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3019.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000856/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3025",
+    "name": "味藏天國",
+    "ja": "焼肉ハウス 味蔵天国",
+    "city": "高山",
+    "category": "牛肉",
+    "lat": 36.14025,
+    "lng": 137.25191,
+    "specialties": [
+      "A5 飛驒牛燒肉"
+    ],
+    "note": "由高山站行去就可以食燒肉；午市預算較低，留意午餐同晚餐之間會休息。",
+    "price": "午餐 ¥1,980 起・晚餐 ¥5,000 起",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "21:30"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "priority": 3,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3025.html"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3025.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21021146/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3028",
+    "name": "甚五郎拉麵 本店",
+    "ja": "甚五郎らーめん本店",
+    "city": "高山",
+    "category": "拉麵",
+    "lat": 36.13827,
+    "lng": 137.2495,
+    "specialties": [
+      "高山拉麵"
+    ],
+    "note": "午市一早開始，想夜晚食麵就要睇星期幾；周日同周一冇開夜市。",
+    "price": "日間 ¥800 起・夜間 ¥1,200 起",
+    "hours": {
+      "0": [
+        [
+          "00:00",
+          "02:00"
+        ],
+        [
+          "10:30",
+          "15:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:30",
+          "15:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:30",
+          "15:00"
+        ],
+        [
+          "20:00",
+          "24:00"
+        ]
+      ],
+      "3": [
+        [
+          "00:00",
+          "02:00"
+        ],
+        [
+          "10:30",
+          "15:00"
+        ],
+        [
+          "20:00",
+          "24:00"
+        ]
+      ],
+      "4": [
+        [
+          "00:00",
+          "02:00"
+        ],
+        [
+          "10:30",
+          "15:00"
+        ],
+        [
+          "20:00",
+          "24:00"
+        ]
+      ],
+      "5": [
+        [
+          "00:00",
+          "02:00"
+        ],
+        [
+          "10:30",
+          "15:00"
+        ],
+        [
+          "20:00",
+          "24:00"
+        ]
+      ],
+      "6": [
+        [
+          "00:00",
+          "02:00"
+        ],
+        [
+          "10:30",
+          "15:00"
+        ],
+        [
+          "20:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": "午市每日 10:30–15:00；周二至周六晚市 20:00–翌日 02:00。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3028.html"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3028.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000621/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3030",
+    "name": "飛驒高山茶寮 三葉",
+    "ja": "飛騨高山茶寮 三葉",
+    "city": "高山",
+    "category": "甜品",
+    "lat": 36.141561,
+    "lng": 137.259601,
+    "specialties": [
+      "蒙布朗",
+      "手毬最中",
+      "焙茶甜品"
+    ],
+    "note": "喺江戶時代町屋入面，可以揀白川園抹茶或焙茶甜品，亦有手毬造型嘅最中餅。",
+    "price": "店內參考 ¥1,000 起",
+    "hours": null,
+    "hoursNote": "通常 11:00–16:30，不定休。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3030.html"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3030.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21017446/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3033",
+    "name": "飛驒蕎麥 小舟",
+    "ja": "飛騨そば小舟",
+    "city": "高山",
+    "category": "日本料理",
+    "lat": 36.141545,
+    "lng": 137.2529969,
+    "specialties": [
+      "飛驒牛蒸籠蕎麥麵",
+      "蕎麥布甸"
+    ],
+    "note": "先夾凍蕎麥麵，再蘸熱牛肉大蔥湯；食完仲可以試用蕎麥粉做嘅布甸。",
+    "price": "店內參考 ¥1,000–2,500",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:30",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:30",
+          "20:00"
+        ]
+      ],
+      "2": [],
+      "3": [],
+      "4": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:30",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:30",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:30",
+          "20:00"
+        ]
+      ]
+    },
+    "hoursNote": "除固定休息日外，亦可能臨時休息。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3033.html"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3033.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21002694/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3100",
+    "name": "鄉土料理 久田屋",
+    "ja": "郷土料理 久田屋",
+    "city": "高山",
+    "category": "日本料理",
+    "lat": 36.140857,
+    "lng": 137.259573,
+    "specialties": [
+      "朴葉味噌",
+      "飛驒山菜料理"
+    ],
+    "note": "想試飛驒家常味道，可以喺呢間町屋食山菜同朴葉味噌午餐。",
+    "price": "食客人均 ¥2,000–2,999",
+    "hours": {
+      "0": [
+        [
+          "10:30",
+          "15:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:30",
+          "15:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:30",
+          "15:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "10:30",
+          "15:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:30",
+          "15:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:30",
+          "15:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3100.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21000814/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3100.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000814/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3101",
+    "name": "茶乃芽",
+    "ja": "茶乃芽",
+    "city": "高山",
+    "category": "甜品",
+    "lat": 36.141923,
+    "lng": 137.259455,
+    "specialties": [
+      "石磨抹茶軟雪糕",
+      "焦糖芝士蛋糕",
+      "迷你鯛魚燒"
+    ],
+    "note": "鍾意茶香可以揀抹茶軟雪糕；想食熱甜品，可以試落單後先炙燒表面嘅芝士蛋糕。",
+    "price": "食客人均 ¥999 以內",
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3101.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21012216/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3101.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21012216/dtlrvwlst/",
+    "video": {
+      "label": "日本旅行譚 · 茶乃芽",
+      "url": "https://www.youtube.com/watch?v=7Jc5ZbKGZZc&t=534s"
+    }
+  },
+  {
+    "id": "takayama-3103",
+    "name": "金乃こって牛",
+    "ja": "花風華 金乃こって牛",
+    "city": "高山",
+    "category": "牛肉",
+    "lat": 36.141919,
+    "lng": 137.260346,
+    "specialties": [
+      "酸橘飛驒牛握壽司",
+      "海膽飛驒牛軍艦"
+    ],
+    "note": "上二之町分店有酸橘三貫組合，同一碟可以比較竹炭鹽、柑橘醋同軍艦。",
+    "price": "酸橘三貫 ¥1,300",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "4": [],
+      "5": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "priority": 3,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3103.html"
+      },
+      {
+        "label": "店方餐牌及時間",
+        "url": "https://kinno-kotteushi.jp/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3103.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21018421/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3104",
+    "name": "飛驒琢磨",
+    "ja": "飛騨牛料理指定店 飛騨琢磨",
+    "city": "高山",
+    "category": "牛肉",
+    "lat": 36.141416,
+    "lng": 137.253726,
+    "specialties": [
+      "飛驒牛壽喜鍋",
+      "朴葉味噌牛肉"
+    ],
+    "note": "喺高山站附近想食熱鍋，可以點飛驒牛壽喜鍋定食，配蛋汁同飯。",
+    "price": "食客人均 午市 ¥2,000–2,999・晚市 ¥10,000–14,999",
+    "hours": null,
+    "hoursNote": "通常 11:00–14:30、17:00–22:00，不定休。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3104.html"
+      },
+      {
+        "label": "店方資料",
+        "url": "https://hidatakuma.com/"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21001481/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3104.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21001481/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3105",
+    "name": "鄉土料理 壽壽屋",
+    "ja": "民芸食事 寿々や",
+    "city": "高山",
+    "category": "日本料理",
+    "lat": 36.142443,
+    "lng": 137.25569,
+    "specialties": [
+      "朴葉味噌牛扒",
+      "飛驒山菜"
+    ],
+    "note": "牛肉、蔥同菇喺朴葉上面慢慢燒，想試飛驒特色味噌，可以揀呢款。",
+    "price": "食客人均 ¥2,000–2,999",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:00"
+        ],
+        [
+          "17:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3105.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21000156/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3105.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000156/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3109",
+    "name": "森羅 飛驒こって牛",
+    "ja": "森羅 こって牛",
+    "city": "高山",
+    "category": "牛肉",
+    "lat": 36.1421988,
+    "lng": 137.2594236,
+    "specialties": [
+      "飛驒牛握壽司",
+      "飛驒牛軍艦"
+    ],
+    "note": "三貫可以一次試齊竹炭鹽、薑醬油同軍艦，連底下塊紫菜米餅都食得。",
+    "price": "握壽司兩貫 ¥800・三款拼盤 ¥1,200",
+    "hours": null,
+    "hoursNote": "通常 10:00–17:00；休息日請查店方月曆。",
+    "priority": 3,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3109.html"
+      },
+      {
+        "label": "店方餐牌及休息日日曆",
+        "url": "https://takayama-kotteushi.jp/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3109.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21023203/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3111",
+    "name": "飛驒大井屋",
+    "ja": "飛騨大井屋",
+    "city": "高山",
+    "category": "甜品",
+    "lat": 36.142931,
+    "lng": 137.259108,
+    "specialties": [
+      "荏胡麻紅豆麻糬",
+      "朴葉味噌饅頭"
+    ],
+    "note": "想食飛驒特色和菓子，可以試用荏胡麻製成嘅「あぶらえ餅」，入面有粒粒紅豆餡。",
+    "price": "食客人均 ¥999 以內",
+    "hours": {
+      "0": [
+        [
+          "10:30",
+          "16:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:30",
+          "16:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:30",
+          "16:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:30",
+          "16:00"
+        ]
+      ],
+      "4": [],
+      "5": [
+        [
+          "10:30",
+          "16:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:30",
+          "16:00"
+        ]
+      ]
+    },
+    "hoursNote": "此為茶座時段。店舖通常 10:00–17:00，偶有臨休。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3111.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21008157/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3111.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21008157/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3113",
+    "name": "茶房 大野屋",
+    "ja": "茶房 大野屋",
+    "city": "高山",
+    "category": "甜品",
+    "lat": 36.141764,
+    "lng": 137.259368,
+    "specialties": [
+      "抹茶紅豆湯",
+      "白玉紅豆湯"
+    ],
+    "note": "想食一碗暖甜品，可以揀抹茶紅豆湯，配烤年糕；白玉紅豆湯每日售完即止。",
+    "price": "食客人均 ¥999 以內",
+    "hours": null,
+    "hoursNote": "通常約 09:00–16:00，不定休。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3113.html"
+      },
+      {
+        "label": "飛驒高山旅遊協會專訪",
+        "url": "https://www.hidatakayama.or.jp/special/detail_131.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21000345/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3113.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000345/",
+    "video": null
+  },
+  {
+    "id": "takayama-3114",
+    "name": "喫茶去 かつて",
+    "ja": "喫茶去 かつて",
+    "city": "高山",
+    "category": "甜品",
+    "lat": 36.141642,
+    "lng": 137.259626,
+    "specialties": [
+      "和風芭菲「あまがさね」",
+      "甘酒芭菲「雪どけ」"
+    ],
+    "note": "抹茶、蕨餅同黑糖蜜集中喺一杯和風芭菲；想食少見口味，可以試自己倒甘酒嘅白色芭菲。",
+    "price": "食客人均 ¥999 以內",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "priority": 3,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3114.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21001138/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3114.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21001138/dtlrvwlst/",
+    "video": {
+      "label": "kurakama · 町屋茶座",
+      "url": "https://www.youtube.com/watch?v=FymFdhawhaQ&t=2411s"
+    }
+  },
+  {
+    "id": "takayama-3118",
+    "name": "麵屋白川",
+    "ja": "麺屋しらかわ",
+    "city": "高山",
+    "category": "拉麵",
+    "lat": 36.142689,
+    "lng": 137.256833,
+    "specialties": [
+      "高山醬油中華麵",
+      "味付溏心蛋"
+    ],
+    "note": "餐牌集中做中華麵：揀普通或大碗，再決定加唔加蛋。湯底有鰹魚同雞骨味。",
+    "price": "食客人均 ¥1,000–1,999",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "15:00"
+        ]
+      ]
+    },
+    "hoursNote": "依旅遊協會最新專訪所列午市；湯底售完提早收舖。晚市資料有出入，出發前請確認。",
+    "priority": 3,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3118.html"
+      },
+      {
+        "label": "高山麵店專訪及午市",
+        "url": "https://www.hidatakayama.or.jp/special/detail_467.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21011738/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3118.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21011738/dtlrvwlst/",
+    "video": {
+      "label": "日本旅行譚 · 麵屋白川",
+      "url": "https://www.youtube.com/watch?v=7Jc5ZbKGZZc&t=490s"
+    }
+  },
+  {
+    "id": "takayama-3121",
+    "name": "助春 飛驒高山店",
+    "ja": "日本一ミンチカツの美味しい店「助春」",
+    "city": "高山",
+    "category": "小食",
+    "lat": 36.140919,
+    "lng": 137.260752,
+    "specialties": [
+      "即炸飛驒牛肉餅"
+    ],
+    "note": "一之町嘅炸肉餅用飛驒牛配淡路洋蔥，落單先炸。買一件趁熱食就試到。",
+    "price": "食客人均 ¥999 以內",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": "偶有臨時休息。",
+    "priority": 3,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3121.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21009431/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3121.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21009431/dtlrvwlst/",
+    "video": {
+      "label": "日本旅行譚 · 飛驒牛肉餅",
+      "url": "https://www.youtube.com/watch?v=7Jc5ZbKGZZc&t=618s"
+    }
+  },
+  {
+    "id": "takayama-3123",
+    "name": "手打蕎麥 壽美久",
+    "ja": "名代手打そば 寿美久(すみきゅう）",
+    "city": "高山",
+    "category": "日本料理",
+    "lat": 36.141936,
+    "lng": 137.257088,
+    "specialties": [
+      "飛驒石磨蕎麥麵"
+    ],
+    "note": "想食麵本身嘅香氣，可以試呢間用飛驒蕎麥、自家石磨磨粉嘅手打麵店。",
+    "price": "食客人均 ¥1,000–1,999",
+    "hours": null,
+    "hoursNote": "通常 11:00–20:00，不定休；售完提早收舖。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3123.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21000681/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3123.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000681/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3141",
+    "name": "いわき 蕨餅",
+    "ja": "いわき",
+    "city": "高山",
+    "category": "甜品",
+    "lat": 36.140125,
+    "lng": 137.259778,
+    "specialties": [
+      "黑糖蜜黃豆粉蕨餅"
+    ],
+    "note": "店主建議蕨餅常溫食，先淋上自家黑糖蜜再灑黃豆粉，可以食到佢特別柔軟嘅口感。",
+    "price": "食客人均 ¥999 以內",
+    "hours": null,
+    "hoursNote": "通常 09:00–17:00，不定休；售完即止。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3141.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21000134/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3141.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000134/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3142",
+    "name": "高山布甸亭",
+    "ja": "高山プリン亭",
+    "city": "高山",
+    "category": "甜品",
+    "lat": 36.141278,
+    "lng": 137.259807,
+    "specialties": [
+      "飛驒牛奶布甸",
+      "雪國布甸"
+    ],
+    "note": "想試基本款可以揀飛驒牛奶配雲呢拿豆；藍白雙色嘅雪國布甸係以高山雪景為靈感。",
+    "price": "食客人均 ¥999 以內",
+    "hours": null,
+    "hoursNote": "店方列 10:00–16:30，不定休。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3142.html"
+      },
+      {
+        "label": "店方資料及時間",
+        "url": "https://takayama-pudding.com/"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21018423/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3142.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21018423/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3166",
+    "name": "稻豐園",
+    "ja": "稲豊園",
+    "city": "高山",
+    "category": "甜品",
+    "lat": 36.1429781,
+    "lng": 137.2569449,
+    "specialties": [
+      "招福貓饅頭"
+    ],
+    "note": "貓臉饅頭共有唔同餡料，由紅豆、黑糖到芝士都有，想買手信可以逐款揀。",
+    "price": "食客人均 ¥999 以內",
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3166.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21001630/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3166.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21001630/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3174",
+    "name": "一服處 あけぼのや",
+    "ja": "いっぷく処 あけぼのや",
+    "city": "高山",
+    "category": "小食",
+    "lat": 36.1427168,
+    "lng": 137.2600865,
+    "specialties": [
+      "醬油糰子",
+      "五平餅",
+      "旅鳥最中"
+    ],
+    "note": "想食鹹香小食可以揀糰子或五平餅；想食甜嘅可以試戴斗笠造型嘅旅鳥最中。",
+    "price": "食客人均 ¥999 以內",
+    "hours": null,
+    "hoursNote": "通常 10:00–16:00，不定休；售完即止。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3174.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21017655/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3174.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21017655/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-3219",
+    "name": "Kitchen 飛驒",
+    "ja": "キッチン飛騨",
+    "city": "高山",
+    "category": "牛肉",
+    "lat": 36.1406658,
+    "lng": 137.2577719,
+    "specialties": [
+      "A5 飛驒牛西冷扒"
+    ],
+    "note": "呢間牛扒屋自 1964 年起專做飛驒牛；如果今餐想集中試一塊牛扒，可以留意西冷。",
+    "price": "旅遊協會參考：A5 西冷 200 g ¥9,680",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "15:30"
+        ],
+        [
+          "17:00",
+          "20:30"
+        ]
+      ],
+      "1": [
+        [
+          "11:30",
+          "15:30"
+        ],
+        [
+          "17:00",
+          "20:30"
+        ]
+      ],
+      "2": [
+        [
+          "11:30",
+          "15:30"
+        ],
+        [
+          "17:00",
+          "20:30"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "11:30",
+          "15:30"
+        ],
+        [
+          "17:00",
+          "20:30"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "15:30"
+        ],
+        [
+          "17:00",
+          "20:30"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "15:30"
+        ],
+        [
+          "17:00",
+          "20:30"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "priority": 3,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_3219.html"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_3219.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000080/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-5124",
+    "name": "meet tree 高山店",
+    "ja": "meet tree TAKAYAMA",
+    "city": "高山",
+    "category": "甜品",
+    "lat": 36.1402646,
+    "lng": 137.2596931,
+    "specialties": [
+      "栗粉軟雪糕",
+      "栗子蒙布朗"
+    ],
+    "note": "上三之町呢間木材品牌小店同時賣栗子甜品，啱鍾意栗香、想買小食嘅人。",
+    "price": "栗粉 Affogato ¥800（食客到訪時）",
+    "hours": null,
+    "hoursNote": "店方列 10:00–16:30，按季節調整；不定休。",
+    "priority": 1,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_5124.html"
+      },
+      {
+        "label": "飛驒高山旅遊協會專訪",
+        "url": "https://www.hidatakayama.or.jp/special/detail_131.html"
+      },
+      {
+        "label": "店方資料及時間",
+        "url": "https://www.meettree.net/f/shoplist"
+      },
+      {
+        "label": "栗粉甜品實訪及價錢",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21022697/dtlrvwlst/B491921608/"
+      },
+      {
+        "label": "栗粉軟雪糕介紹",
+        "url": "https://www.hidatakayama.or.jp/special/detail_517.html"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_5124.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21022697/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-5127",
+    "name": "三町拉麵",
+    "ja": "さんまちラーメン",
+    "city": "高山",
+    "category": "拉麵",
+    "lat": 36.1405745,
+    "lng": 137.2597371,
+    "specialties": [
+      "高山拉麵",
+      "低溫豬肩叉燒"
+    ],
+    "note": "上三之町主街嘅午市麵店，用低溫煮嘅豬肩肉做叉燒，想食就留意最後落單時間。",
+    "price": "食客人均 ¥1,000–1,999",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "14:30"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "14:30"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "14:30"
+        ]
+      ],
+      "3": [],
+      "4": [
+        [
+          "10:00",
+          "14:30"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "14:30"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "14:30"
+        ]
+      ]
+    },
+    "hoursNote": "最後點餐 14:00。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_5127.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21021411/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_5127.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21021411/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-5128",
+    "name": "Bagpipe 喫茶店",
+    "ja": "バグパイプ",
+    "city": "高山",
+    "category": "甜品",
+    "lat": 36.1411123,
+    "lng": 137.2590905,
+    "specialties": [
+      "水滴冰咖啡",
+      "手作甜品",
+      "飛驒水果汁"
+    ],
+    "note": "想坐低休息，可以試慢滴冰咖啡配手作甜品；果汁口味就跟季節。",
+    "price": "水滴冰咖啡 ¥500・果汁 ¥600 起",
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_5128.html"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_5128.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000792/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-5245",
+    "name": "大眾居酒屋 味平",
+    "ja": "大衆居酒屋あじ平",
+    "city": "高山",
+    "category": "日本料理",
+    "lat": 36.1441227,
+    "lng": 137.2537403,
+    "specialties": [
+      "北陸海鮮",
+      "飛驒牛",
+      "飛驒鄉土料理"
+    ],
+    "note": "想夜晚幾個人分菜，呢度可以同枱點北陸海鮮同飛驒牛，再問當季有咩地酒。",
+    "price": "食客人均 ¥6,000–7,999",
+    "hours": {
+      "0": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "1": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "2": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "3": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "4": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "5": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "6": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": "偶有臨時休息。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_5245.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21001384/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_5245.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21001384/dtlrvwlst/",
+    "video": {
+      "label": "kurakama · 味平居酒屋",
+      "url": "https://www.youtube.com/watch?v=FymFdhawhaQ&t=20s"
+    }
+  },
+  {
+    "id": "takayama-5246",
+    "name": "鼓中華麵",
+    "ja": "つづみそば",
+    "city": "高山",
+    "category": "拉麵",
+    "lat": 36.1431331,
+    "lng": 137.2560162,
+    "specialties": [
+      "高山中華麵"
+    ],
+    "note": "豬骨同蔬菜煮成清醬油湯，配幼身曲麵；想試傳統高山麵，可以從呢一碗開始。",
+    "price": "食客人均 ¥1,000–1,999",
+    "hours": {
+      "0": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:30",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": "售完即止。",
+    "priority": 3,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_5246.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21000790/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_5246.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000790/dtlrvwlst/",
+    "video": {
+      "label": "kurakama · 鼓中華麵",
+      "url": "https://www.youtube.com/watch?v=FymFdhawhaQ&t=2565s"
+    }
+  },
+  {
+    "id": "takayama-5247",
+    "name": "桔梗屋",
+    "ja": "桔梗屋",
+    "city": "高山",
+    "category": "拉麵",
+    "lat": 36.143503,
+    "lng": 137.2570499,
+    "specialties": [
+      "醬油中華麵",
+      "雲吞麵"
+    ],
+    "note": "清醬油湯配幼曲麵，可以點中華麵，想多樣配料就揀雲吞麵。",
+    "price": "食客人均 午市 ¥1,000–1,999・晚市 ¥999 以內",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ],
+      "4": [],
+      "5": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "14:30"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ]
+    },
+    "hoursNote": "逢周四通常休息，公眾假期例外；售完即止。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_5247.html"
+      },
+      {
+        "label": "岐阜縣飛驒保健所菜式介紹",
+        "url": "https://www.pref.gifu.lg.jp/page/11615.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21000809/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_5247.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000809/dtlrvwlst/",
+    "video": {
+      "label": "高山拉麵店巡訪 · 桔梗屋",
+      "url": "https://www.youtube.com/watch?v=w5cFmvVlR1Y&t=287s"
+    }
+  },
+  {
+    "id": "takayama-5251",
+    "name": "松喜壽司",
+    "ja": "松喜すし",
+    "city": "高山",
+    "category": "海鮮",
+    "lat": 36.1441783,
+    "lng": 137.2545095,
+    "specialties": [
+      "日本海魚鮮握壽司"
+    ],
+    "note": "飛驒係山城，但呢間由魚店起家嘅壽司店會向富山、金澤入貨；可以問當日魚款。",
+    "price": "食客人均 午市 ¥1,000–1,999・晚市 ¥6,000–7,999",
+    "hours": null,
+    "hoursNote": "通常 11:00–14:00、17:30–23:00，不定休。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_5251.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21000048/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_5251.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000048/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-5288",
+    "name": "鄉土料理 京屋",
+    "ja": "京や",
+    "city": "高山",
+    "category": "日本料理",
+    "lat": 36.1462619,
+    "lng": 137.2589866,
+    "specialties": [
+      "炭火飛驒牛",
+      "朴葉味噌定食"
+    ],
+    "note": "想喺圍爐裏邊慢慢燒肉，可以揀炭火飛驒牛；亦有用朴葉盛味噌嘅定食。",
+    "price": "炭火網燒 ¥2,200",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ],
+      "2": [],
+      "3": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_5288.html"
+      },
+      {
+        "label": "店方餐牌",
+        "url": "https://www.kyoya-hida.jp/menu.php"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_5288.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21000305/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-5620",
+    "name": "中華麵 鄉里",
+    "ja": "中華そば郷里",
+    "city": "高山",
+    "category": "拉麵",
+    "lat": 36.1409755,
+    "lng": 137.2526329,
+    "specialties": [
+      "魚介雞湯高山拉麵"
+    ],
+    "note": "由高山站步行約兩分鐘。午市較早完，想食雞骨、煮干、昆布醬油湯麵可以預早到。",
+    "price": "食客人均 ¥999 以內",
+    "hours": {
+      "0": [
+        [
+          "10:30",
+          "13:30"
+        ]
+      ],
+      "1": [
+        [
+          "10:30",
+          "13:30"
+        ]
+      ],
+      "2": [
+        [
+          "10:30",
+          "13:30"
+        ]
+      ],
+      "3": [
+        [
+          "10:30",
+          "13:30"
+        ]
+      ],
+      "4": [],
+      "5": [
+        [
+          "10:30",
+          "13:30"
+        ]
+      ],
+      "6": [
+        [
+          "10:30",
+          "13:30"
+        ]
+      ]
+    },
+    "hoursNote": null,
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_5620.html"
+      },
+      {
+        "label": "食べログ · 食客預算統計",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21002668/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_5620.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21002668/dtlrvwlst/",
+    "video": null
+  },
+  {
+    "id": "takayama-6301",
+    "name": "丸明 古街店",
+    "ja": "丸明古い町並み店",
+    "city": "高山",
+    "category": "牛肉",
+    "lat": 36.1423773,
+    "lng": 137.2598352,
+    "specialties": [
+      "飛驒牛壽喜燒",
+      "燒肉御膳"
+    ],
+    "note": "上二之町呢間係丸明精肉店直營餐廳；想坐低食壽喜燒或燒肉御膳，可以認住呢間分店。",
+    "price": "壽喜燒套餐 240 g 兩人份 ¥7,280（食客到訪時）",
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ]
+    },
+    "hoursNote": "商場列最後點餐 19:30，元旦休息。",
+    "priority": 2,
+    "sources": [
+      {
+        "label": "飛驒高山旅遊協會 · 店舖資料及地圖",
+        "url": "https://www.hidatakayama.or.jp/eat/detail_6301.html"
+      },
+      {
+        "label": "飛驒天領商場 · 店舖時間",
+        "url": "https://hida-tenryo.jp/store_guide/hidagyu-maruaki/"
+      },
+      {
+        "label": "食べログ · 壽喜燒套餐實訪價錢",
+        "url": "https://tabelog.com/gifu/A2104/A210401/21024868/"
+      }
+    ],
+    "photoPage": "https://www.hidatakayama.or.jp/eat/detail_6301.html",
+    "reviewUrl": "https://tabelog.com/gifu/A2104/A210401/21024868/dtlrvwlst/B537021248/",
+    "video": null
+  }
+]
